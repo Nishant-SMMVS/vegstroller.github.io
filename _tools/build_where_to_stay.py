@@ -59,7 +59,7 @@ def build(rs):
        "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
        "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
        "datePublished": cfg['published'], "dateModified": cfg['updated'], "mainEntityOfPage": url,
-       "image": "https://vegstroller.com/" + cfg['hero']},
+       **({"image": "https://vegstroller.com/" + cfg['hero']} if cfg.get('hero') else {})},
       {"@context": "https://schema.org", "@type": "ItemList", "name": cfg['h1'],
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": h['name'], "url": url + '#' + slug(h['name'])} for i, h in enumerate(hs)]},
       {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -70,7 +70,8 @@ def build(rs):
         {"@type": "ListItem", "position": 3, "name": cfg['place'], "item": url}]}]
     tpl = open(os.path.join(ROOT, '_tools', 'where_to_stay_template.html'), encoding='utf-8').read()
     out = (tpl.replace('{{TITLE}}', E(cfg['title'])).replace('{{DESCRIPTION}}', E(cfg['description']))
-           .replace('{{CANONICAL}}', url).replace('{{HERO}}', cfg['hero']).replace('{{HERO_ALT}}', E(cfg['hero_alt']))
+           .replace('{{CANONICAL}}', url).replace('{{OGIMG}}', f'<meta property="og:image" content="https://vegstroller.com/{cfg["hero"]}">\n' if cfg.get('hero') else '')
+           .replace('{{HEROIMG}}', f'    <img class="hero-img" src="{cfg["hero"]}" alt="{E(cfg.get("hero_alt",""))}">\n' if cfg.get('hero') else '')
            .replace('{{H1}}', E(cfg['h1'])).replace('{{UPDATED_TEXT}}', cfg['updated_text'])
            .replace('{{ANSWER}}', cfg['answer']).replace('{{QUICK}}', cfg['quick'])
            .replace('{{ROWS}}', rows).replace('{{AREAS}}', areas).replace('{{CARDS}}', '\n'.join(card(h) for h in hs))

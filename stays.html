@@ -2265,6 +2265,7 @@
     },
     {
         "name": "Village Hotel Sentosa",
+        "area": "Sentosa",
         "zone": "Southeast Asia",
         "region": "Singapore",
         "city": "Singapore",
@@ -2278,6 +2279,7 @@
     },
     {
         "name": "W Singapore",
+        "area": "Sentosa Cove",
         "zone": "Southeast Asia",
         "region": "Singapore",
         "city": "Singapore",
@@ -2291,6 +2293,7 @@
     },
     {
         "name": "Marina Bay",
+        "area": "Marina Bay",
         "zone": "Southeast Asia",
         "region": "Singapore",
         "city": "Singapore",
@@ -2304,6 +2307,7 @@
     },
     {
         "name": "Fullerton Hotel",
+        "area": "Marina Bay",
         "zone": "Southeast Asia",
         "region": "Singapore",
         "city": "Singapore",
@@ -2494,31 +2498,27 @@
         "badge": "Hotel",
         "basis": "We stayed",
         "pros": [
-            "Marriott property",
-            "Family friendly and large hotel with 2 wings",
-            "Offers free breakfast for kids below 12 years",
-            "Has 2-3 Indian options in breakfast",
-            "This hotel has 2 different bus stops and both are 2 - 3 min walk",
-            "Central location allows easy access to all major attractions",
-            "7-Eleven, McDonald's, Starbucks and Zhongshan Mall nearby",
-            "Complimentary shuttle service between hotel and Novena MRT station",
-            "Good swimming pool, gym",
-            "Has laundry room with pay per use option",
-            "Has a small billiards table in lobby",
-            "Has few slides for children to play",
-            "Vast grass area to walk/play/sit"
+            "Marriott property with good rooms; family friendly and large, with 2 wings",
+            "Central location: Sentosa, the Zoo and most major attractions are about 30 minutes or less by cab, for around S$15–20",
+            "Two bus stops, each a 2–3 minute walk, with buses to almost every part of Singapore",
+            "Free shuttle to Novena MRT station, every 30 minutes at peak hours and hourly otherwise",
+            "Direct access from the hotel into the mall next door, with a food court that has Indian and vegetarian options",
+            "7-Eleven on the campus, and McDonald's and Starbucks nearby",
+            "Free breakfast for kids below 12 years; 2–3 Indian options at breakfast",
+            "Good swimming pool and gym, a few slides for children, and a big lawn to walk, play or sit",
+            "Pay-per-use laundry room and a small billiards table in the lobby"
         ],
         "cons": [
-            "Same Indian breakfast is served everyday and you will get bored",
-            "Veg options in breakfast are limited only to Idli, Dosa, Maida paratha, kidney beans (rajma), breads, fruits, juice and milk",
-            "15 min walk to Novena MRT station"
+            "The vegetarian breakfast spread is limited (idli, dosa, maida paratha, rajma, breads, fruits, juice and milk) and barely changes. We stayed 7 days and were tired of it after 3–4 days",
+            "Novena MRT station is about a 15-minute walk, so plan around the free shuttle",
+            "The mall next door is for food, cosmetics and everyday shopping, not clothes"
         ],
         "agodaLink": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1934193&hid=409796",
         "bookingLink": "https://www.booking.com/hotel/sg/aloft-singapore-novena.html",
         "area": "Novena"
     },
     {
-        "name": "Royal Plaza on Scots",
+        "name": "Royal Plaza on Scotts",
         "zone": "Southeast Asia",
         "region": "Singapore",
         "city": "Singapore",
@@ -3098,7 +3098,7 @@
         
         mainTitle.innerText = `Luxury Stays in ${regionName}`;
         document.getElementById('main-subtitle').style.display = "none";
-        const guides = { "daman": "where-to-stay-daman.html" };
+        const guides = { "daman": "where-to-stay-daman.html", "singapore": "where-to-stay-singapore.html" };
         const guideEl = document.getElementById('region-guide');
         const g = guides[regionName.toLowerCase()];
         guideEl.innerHTML = g ? `📖 Read our full guide: <a href="${g}" style="color:#A8862A; font-weight:700;">Where to stay in ${regionName} with family</a>` : "";

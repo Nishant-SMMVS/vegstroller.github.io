@@ -1,11 +1,22 @@
 {
- "regions": ["Kerala"],
+ "regions": [
+  "Kerala"
+ ],
  "place": "Kerala",
- "pin": ["Scenic", "KTDC Resort", "Taj Resorts and Spa Bekal", "Dew Drops Resort", "Avadale", "Dreams Paradise Airport Residency"],
+ "pin": [
+  "Scenic",
+  "KTDC Resort",
+  "Taj Resorts and Spa Bekal",
+  "Dew Drops Resort",
+  "Avadale",
+  "Dreams Paradise Airport Residency"
+ ],
  "title": "Where to Stay in Kerala with Family: Munnar, Thekkady, Kumarakom, Kochi & Bekal (2027) | VegStroller",
  "h1": "Where to Stay in Kerala with Family: Munnar, Thekkady, Kumarakom, Kochi & Bekal (2027)",
  "description": "Where Indian vegetarian families should stay in Kerala: 24 hotels and resorts across Munnar, Thekkady, Kumarakom, Alleppey, Kochi and Bekal, with honest notes from the 6 we stayed at, and FAQs.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "images/stays/kerala-taj-bekal.jpg",
  "hero_alt": "Two children walking on the lawns of Taj Resorts and Spa, Bekal, Kerala",
  "answer": "<p><strong>Short answer:</strong> pick one stay per stop, and check how far it is from town. Our picks from our own trips: <a href=\"#scenic\">Scenic</a> in Munnar (Taj group, kids' activity room), <a href=\"#ktdc-resort\">KTDC Resort</a> in Kumarakom (bird sanctuary inside, backwaters from the property), <a href=\"#avadale\">Avadale</a> in Thekkady (simple and clean, tasty food) and <a href=\"#taj-resorts-and-spa-bekal\">Taj Bekal</a> for a beach stay with lots for kids to do.</p><p>For peace and greenery in Munnar, <a href=\"#dew-drops-resort\">Dew Drops</a> is a lovely farm resort, but it is about 45 minutes from town, so book it only if you have your own car. For a late or early flight, <a href=\"#dreams-paradise-airport-residency\">Dreams Paradise</a> is a 3-minute drive from Kochi airport, with free airport transfers.</p>",
@@ -26,21 +37,64 @@
   "Hotel Grand Plaza": "Staying in the middle of Munnar town"
  },
  "areas": [
-  {"name": "Munnar: tea hills (check the distance to town)", "text": "Munnar's resorts are spread far apart. Scenic is in Munnar town (though you can't walk to the main road), KMansion is about 12 km out, and Dew Drops is about 45 minutes away with nothing nearby. If you won't have your own car, stay closer to town."},
-  {"name": "Thekkady: for Periyar Tiger Reserve", "text": "Avadale, where we stayed, is a 10-minute drive from the Periyar Tiger Reserve bus stand. Several more comfortable stays are on our list."},
-  {"name": "Kumarakom and Alleppey: for the backwaters", "text": "Kumarakom is calmer, with the bird sanctuary and backwaters right at the KTDC Resort and the Taj next door. Alleppey suits families who want to see the boat race: Ramada is 50 m from the finishing point."},
-  {"name": "Kochi airport: for overnight stops", "text": "Several hotels sit within minutes of the airport, from Taj Cochin International Airport (right opposite) and Port Muziris to budget options like Dreams Paradise, which has free airport transfers and Saravana Bhavan nearby."},
-  {"name": "Bekal: for a beach stay in north Kerala", "text": "Taj Bekal has a private beach, kayaking and backwaters inside the property, and enough games to keep kids busy for days. The Lalit is on our list."}
+  {
+   "name": "Munnar: tea hills (check the distance to town)",
+   "text": "Munnar's resorts are spread far apart. Scenic is in Munnar town (though you can't walk to the main road), KMansion is about 12 km out, and Dew Drops is about 45 minutes away with nothing nearby. If you won't have your own car, stay closer to town."
+  },
+  {
+   "name": "Thekkady: for Periyar Tiger Reserve",
+   "text": "Avadale, where we stayed, is a 10-minute drive from the Periyar Tiger Reserve bus stand. Several more comfortable stays are on our list."
+  },
+  {
+   "name": "Kumarakom and Alleppey: for the backwaters",
+   "text": "Kumarakom is calmer, with the bird sanctuary and backwaters right at the KTDC Resort and the Taj next door. Alleppey suits families who want to see the boat race: Ramada is 50 m from the finishing point."
+  },
+  {
+   "name": "Kochi airport: for overnight stops",
+   "text": "Several hotels sit within minutes of the airport, from Taj Cochin International Airport (right opposite) and Port Muziris to budget options like Dreams Paradise, which has free airport transfers and Saravana Bhavan nearby."
+  },
+  {
+   "name": "Bekal: for a beach stay in north Kerala",
+   "text": "Taj Bekal has a private beach, kayaking and backwaters inside the property, and enough games to keep kids busy for days. The Lalit is on our list."
+  }
  ],
  "food": "<p>Kerala is easy for vegetarians: South Indian breakfasts are everywhere. What we found at our stays:</p><ul><li><strong>Dew Drops (Munnar):</strong> a limited menu, but tasty. Breakfast is three simple dishes a day (for us, upma, idli and chole bhature one day, then dosa, vermicelli and puri bhaji the next), plus bread, eggs and juice.</li><li><strong>Avadale (Thekkady):</strong> tasty food from the in-house restaurant.</li><li><strong>Dreams Paradise (Kochi airport):</strong> no in-house restaurant, but dhabas and Saravana Bhavan are close by.</li><li><strong>Port Muziris (Kochi airport):</strong> recommended to us for amazing food.</li></ul><p>More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Check the map before you book in Munnar.</strong> A resort 45 minutes out is peaceful, but every outing becomes a drive.</li><li><strong>Ask what's free.</strong> At Taj Bekal, some activities are free and some are paid. \"Moonlight rafting\" there is a luxury boat ride, not real rafting.</li><li><strong>Book a plantation-view room</strong> at Dew Drops for the best views.</li><li><strong>Staying near the airport?</strong> Budget hotels like Dreams Paradise and Transit Suites are perfect for one night before an early flight, but don't expect resort facilities.</li><li><strong>Weekend bonus in Munnar:</strong> Scenic puts on a free Kalaripayattu martial arts show for guests on weekends.</li></ul>",
  "faqs": [
-  {"q": "Where should a family stay in Munnar?", "a": "Stay in or near Munnar town if you won't have your own car. We liked Scenic, a Taj group resort in town with an activity room for kids and rooms with walk-in pool access. Dew Drops is a peaceful farm resort, but it is about 45 minutes from Munnar."},
-  {"q": "Which Kerala resort is best for kids?", "a": "Taj Bekal kept our kids busiest: a private beach, carrom, cricket, archery, billiards, badminton, foosball, cycling, and kayaking and backwaters inside the property. In Munnar, Scenic has an activity room with billiards, slides and puzzles."},
-  {"q": "Where should we stay for the Kerala backwaters?", "a": "Kumarakom. The KTDC Resort, where we stayed, has the bird sanctuary inside the property, a great pool, and backwater and houseboat trips from the resort itself."},
-  {"q": "Which hotels are closest to Kochi airport?", "a": "Taj Cochin International Airport is right opposite. Dreams Paradise is a 3-minute drive and offers free airport transfers, and Port Muziris is a 4-minute drive. All suit a late-night arrival or early departure."},
-  {"q": "Is Avadale in Thekkady good for families?", "a": "For a short, budget stay, yes: it is small and clean, with lots of greenery, tasty food and an activity room, 10 minutes by car from the Periyar Tiger Reserve bus stand. It is a no-frills hotel down a narrow lane, without an intercom in the rooms."},
-  {"q": "Is vegetarian food easy to find in Kerala?", "a": "Yes. South Indian vegetarian breakfasts (idli, dosa, upma, puri) are standard, and most hotels and towns have vegetarian restaurants."}
+  {
+   "q": "Where should a family stay in Munnar?",
+   "a": "Stay in or near Munnar town if you won't have your own car. We liked Scenic, a Taj group resort in town with an activity room for kids and rooms with walk-in pool access. Dew Drops is a peaceful farm resort, but it is about 45 minutes from Munnar."
+  },
+  {
+   "q": "Which Kerala resort is best for kids?",
+   "a": "Taj Bekal kept our kids busiest: a private beach, carrom, cricket, archery, billiards, badminton, foosball, cycling, and kayaking and backwaters inside the property. In Munnar, Scenic has an activity room with billiards, slides and puzzles."
+  },
+  {
+   "q": "Where should we stay for the Kerala backwaters?",
+   "a": "Kumarakom. The KTDC Resort, where we stayed, has the bird sanctuary inside the property, a great pool, and backwater and houseboat trips from the resort itself."
+  },
+  {
+   "q": "Which hotels are closest to Kochi airport?",
+   "a": "Taj Cochin International Airport is right opposite. Dreams Paradise is a 3-minute drive and offers free airport transfers, and Port Muziris is a 4-minute drive. All suit a late-night arrival or early departure."
+  },
+  {
+   "q": "Is Avadale in Thekkady good for families?",
+   "a": "For a short, budget stay, yes: it is small and clean, with lots of greenery, tasty food and an activity room, 10 minutes by car from the Periyar Tiger Reserve bus stand. It is a no-frills hotel down a narrow lane, without an intercom in the rooms."
+  },
+  {
+   "q": "Is vegetarian food easy to find in Kerala?",
+   "a": "Yes. South Indian vegetarian breakfasts (idli, dosa, upma, puri) are standard, and most hotels and towns have vegetarian restaurants."
+  }
  ],
- "related": "Browse all our family stays across India and abroad, or read our trip Blueprints."
+ "related": "Browse all our family stays across India and abroad, or read our trip Blueprints.",
+ "stay_videos": {
+  "Avadale": [
+   "G7ZUuMGxRwc",
+   "Avadale Thekkady: Clean Budget Hotel near Periyar Tiger Reserve"
+  ],
+  "Dreams Paradise Airport Residency": [
+   "_s4HttzK4JM",
+   "Dreams Paradise Airport Residency, Kochi: Budget Hotel near the Airport"
+  ]
+ }
 }

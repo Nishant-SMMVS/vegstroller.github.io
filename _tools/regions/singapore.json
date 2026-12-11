@@ -1,10 +1,14 @@
 {
- "regions": ["Singapore"],
+ "regions": [
+  "Singapore"
+ ],
  "place": "Singapore",
  "title": "Where to Stay in Singapore with Family: Hotels for Indian Vegetarians (2027) | VegStroller",
  "h1": "Where to Stay in Singapore with Family: Hotels for Indian Vegetarians (2027)",
  "description": "Where Indian vegetarian families should stay in Singapore: Little India vs Orchard vs Novena vs Sentosa, 18 hotels with honest notes from our 7-night stay at Aloft Novena, Indian breakfast tips and FAQs.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "",
  "answer": "<p><strong>Short answer:</strong> for an Indian vegetarian family, stay near <strong>Little India / Farrer Park</strong> if easy Indian food matters most, or <strong>Orchard Road</strong> if shopping does. Both are close to an MRT station, and several hotels there serve Indian breakfast.</p><p>We stayed 7 nights at <a href=\"#aloft-novena\">Aloft Novena</a>: good rooms, a central location (most attractions within about 30 minutes, S$15–20 by cab), two bus stops and a free MRT shuttle. The catch was breakfast: the vegetarian spread was small and barely changed, and we were tired of it in 3–4 days.</p>",
  "quick": "<ul><li><strong>Our stay:</strong> <a href=\"#aloft-novena\">Aloft Novena</a> (7 nights)</li><li><strong>Best area for Indian food:</strong> Little India / Farrer Park</li><li><strong>Best area for shopping:</strong> Orchard Road</li><li><strong>Best on a budget:</strong> <a href=\"#v-lavender\">V Lavender</a> or <a href=\"#hotel-boss\">Hotel Boss</a></li><li><strong>Best big family hotel:</strong> <a href=\"#furama-riverfront\">Furama Riverfront</a> (large pool, kids' play area, Indian breakfast)</li><li><strong>Kids stay free:</strong> <a href=\"#royal-plaza-on-scotts\">Royal Plaza on Scotts</a> (up to 11 years on existing bedding)</li><li><strong>How long:</strong> 6–7 nights for a relaxed family trip (see our <a href=\"singapore-blueprint.html\">itinerary</a>)</li><li><strong>Getting around:</strong> MRT and buses with an EZ-Link card; Grab cabs for the Zoo and Sentosa</li></ul>",
@@ -25,23 +29,68 @@
   "Ibis Budget Singapore Gold": "Lowest budget (not ideal for families)"
  },
  "areas": [
-  {"name": "Little India / Farrer Park / Serangoon: best for Indian food", "text": "Indian restaurants, temples, Mustafa Centre and pure-veg favourites like Komala Vilas and Saravana Bhavan are all within walking distance, and most hotels here serve Indian breakfast. Farrer Park and Little India MRT stations connect you to the rest of the city. Holiday Inn Little India, Serangoon House and Hilton Garden Inn are here."},
-  {"name": "Orchard Road: best for shopping", "text": "Singapore's main shopping street, with Ion Orchard, Paragon and Wisma Atria. Hotels are pricier, but Orchard MRT is close and mall food courts have vegetarian options. Royal Plaza on Scotts, Holiday Inn Express and Yotel are here."},
-  {"name": "Novena: central and calmer (where we stayed)", "text": "Novena sits in the middle of the island, so most attractions are a short cab or bus ride away. It is quieter than Orchard or Little India. At Aloft Novena, the MRT is about a 15-minute walk, but the hotel's free shuttle covers it."},
-  {"name": "Lavender / Bugis: best on a budget", "text": "Good-value hotels near Lavender MRT, a short hop from Little India and Bugis Street shopping. V Lavender and Hotel Boss are here."},
-  {"name": "River (Havelock, Robertson Quay) and City Centre", "text": "Riverside hotels suit families who want space (Furama Riverfront) or couples who want a stylish base (M Social, M Studio). M Hotel in the City Centre is 5 minutes from Tanjong Pagar MRT."},
-  {"name": "Sentosa and Marina Bay: for a splurge", "text": "Sentosa (Village Hotel, W Singapore) is great on your Universal Studios and Oceanarium days, but far from Indian food in the evenings. Marina Bay (Marina Bay Sands, The Fullerton) puts you next to Gardens by the Bay and the light shows. Many families base themselves in the city and visit Sentosa for the day."},
-  {"name": "Geylang: avoid with family", "text": "Hotels in Geylang are cheap, but the nightlife and red-light area around them may not suit families."}
+  {
+   "name": "Little India / Farrer Park / Serangoon: best for Indian food",
+   "text": "Indian restaurants, temples, Mustafa Centre and pure-veg favourites like Komala Vilas and Saravana Bhavan are all within walking distance, and most hotels here serve Indian breakfast. Farrer Park and Little India MRT stations connect you to the rest of the city. Holiday Inn Little India, Serangoon House and Hilton Garden Inn are here."
+  },
+  {
+   "name": "Orchard Road: best for shopping",
+   "text": "Singapore's main shopping street, with Ion Orchard, Paragon and Wisma Atria. Hotels are pricier, but Orchard MRT is close and mall food courts have vegetarian options. Royal Plaza on Scotts, Holiday Inn Express and Yotel are here."
+  },
+  {
+   "name": "Novena: central and calmer (where we stayed)",
+   "text": "Novena sits in the middle of the island, so most attractions are a short cab or bus ride away. It is quieter than Orchard or Little India. At Aloft Novena, the MRT is about a 15-minute walk, but the hotel's free shuttle covers it."
+  },
+  {
+   "name": "Lavender / Bugis: best on a budget",
+   "text": "Good-value hotels near Lavender MRT, a short hop from Little India and Bugis Street shopping. V Lavender and Hotel Boss are here."
+  },
+  {
+   "name": "River (Havelock, Robertson Quay) and City Centre",
+   "text": "Riverside hotels suit families who want space (Furama Riverfront) or couples who want a stylish base (M Social, M Studio). M Hotel in the City Centre is 5 minutes from Tanjong Pagar MRT."
+  },
+  {
+   "name": "Sentosa and Marina Bay: for a splurge",
+   "text": "Sentosa (Village Hotel, W Singapore) is great on your Universal Studios and Oceanarium days, but far from Indian food in the evenings. Marina Bay (Marina Bay Sands, The Fullerton) puts you next to Gardens by the Bay and the light shows. Many families base themselves in the city and visit Sentosa for the day."
+  },
+  {
+   "name": "Geylang: avoid with family",
+   "text": "Hotels in Geylang are cheap, but the nightlife and red-light area around them may not suit families."
+  }
  ],
  "food": "<ul><li><strong>Little India:</strong> Komala Vilas and Saravana Bhavan for South Indian vegetarian meals.</li><li><strong>Gardens by the Bay:</strong> Bismillah at the Jurassic Nest food hall near the Supertrees has Indian vegetarian food.</li><li><strong>Sentosa:</strong> Kailash Parbat (near Imbiah) for Indian vegetarian food, and the Beach Station food court for Indian and Mexican vegetarian options. There is no Indian food inside Universal Studios, so carry theplas or sandwiches.</li><li><strong>Singapore Zoo:</strong> Copper Chimney for an Indian meal.</li><li><strong>Changi Airport:</strong> Bikanerwala at Terminal 3.</li><li><strong>Near Aloft Novena:</strong> the mall next door has a food court with Indian and vegetarian options.</li></ul><p>More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Check the vegetarian breakfast before a long stay.</strong> On a 7-night stay, a small, unchanging veg spread gets tiring fast. Hotels near Little India usually have more Indian choices.</li><li><strong>Look at bus stops, not just the MRT.</strong> Aloft Novena's MRT is a 15-minute walk, but its two bus stops and free shuttle made getting around easy.</li><li><strong>Cabs are reasonable from a central hotel.</strong> From Novena, most attractions were about 30 minutes or less, for around S$15–20 by Grab.</li><li><strong>Get an EZ-Link card</strong> at the airport or any 7-Eleven for the MRT and buses, and avoid the MRT from 7–9 am and 5–7 pm.</li><li><strong>Use the pool.</strong> After a day of walking at Universal or the Zoo, a hotel pool saves the evening for kids.</li></ul>",
  "faqs": [
-  {"q": "Which is the best area to stay in Singapore for an Indian vegetarian family?", "a": "Little India and Farrer Park, for Indian breakfasts and pure-veg restaurants within walking distance. Orchard Road suits families who want shopping, and Novena gives a central, quieter base."},
-  {"q": "Which Singapore hotels serve Indian vegetarian breakfast?", "a": "On our list, M Hotel, Furama Riverfront, Holiday Inn Little India, Hilton Garden Inn, Serangoon House, Royal Plaza on Scotts, Holiday Inn Express Orchard and Hotel Boss all have Indian options. Aloft Novena has 2–3 Indian dishes, but the spread is limited and repeats daily."},
-  {"q": "Is Aloft Novena good for families?", "a": "Yes, with one caveat. We stayed 7 nights and liked the rooms, the central location, the two nearby bus stops, the free MRT shuttle, the pool and the mall next door. The vegetarian breakfast was small and repetitive, so plan to eat some meals outside."},
-  {"q": "Should we stay on Sentosa with kids?", "a": "Only if Sentosa is the focus of your trip. It is convenient for Universal Studios and the Oceanarium, but far from Indian food and the rest of the city, so most families stay in the city and visit Sentosa for one or two days."},
-  {"q": "Which Singapore hotels let kids stay free?", "a": "Royal Plaza on Scotts lets children up to 11 stay free with parents on existing bedding, and Aloft Novena gives free breakfast to kids below 12. Check the current policy when you book."},
-  {"q": "How much does a cab cost from central Singapore to Sentosa or the Zoo?", "a": "From Novena, we paid around S$15–20 for most rides of up to about 30 minutes. The Zoo is far from the nearest MRT, so a Grab cab is the easiest way to get there."}
+  {
+   "q": "Which is the best area to stay in Singapore for an Indian vegetarian family?",
+   "a": "Little India and Farrer Park, for Indian breakfasts and pure-veg restaurants within walking distance. Orchard Road suits families who want shopping, and Novena gives a central, quieter base."
+  },
+  {
+   "q": "Which Singapore hotels serve Indian vegetarian breakfast?",
+   "a": "On our list, M Hotel, Furama Riverfront, Holiday Inn Little India, Hilton Garden Inn, Serangoon House, Royal Plaza on Scotts, Holiday Inn Express Orchard and Hotel Boss all have Indian options. Aloft Novena has 2–3 Indian dishes, but the spread is limited and repeats daily."
+  },
+  {
+   "q": "Is Aloft Novena good for families?",
+   "a": "Yes, with one caveat. We stayed 7 nights and liked the rooms, the central location, the two nearby bus stops, the free MRT shuttle, the pool and the mall next door. The vegetarian breakfast was small and repetitive, so plan to eat some meals outside."
+  },
+  {
+   "q": "Should we stay on Sentosa with kids?",
+   "a": "Only if Sentosa is the focus of your trip. It is convenient for Universal Studios and the Oceanarium, but far from Indian food and the rest of the city, so most families stay in the city and visit Sentosa for one or two days."
+  },
+  {
+   "q": "Which Singapore hotels let kids stay free?",
+   "a": "Royal Plaza on Scotts lets children up to 11 stay free with parents on existing bedding, and Aloft Novena gives free breakfast to kids below 12. Check the current policy when you book."
+  },
+  {
+   "q": "How much does a cab cost from central Singapore to Sentosa or the Zoo?",
+   "a": "From Novena, we paid around S$15–20 for most rides of up to about 30 minutes. The Zoo is far from the nearest MRT, so a Grab cab is the easiest way to get there."
+  }
  ],
- "related": "Read our <a href=\"singapore-blueprint.html\" style=\"color: var(--gold);\">7-day Singapore family itinerary</a> for the day-by-day plan, or browse family stays across India and abroad."
+ "related": "Read our <a href=\"singapore-blueprint.html\" style=\"color: var(--gold);\">7-day Singapore family itinerary</a> for the day-by-day plan, or browse family stays across India and abroad.",
+ "stay_videos": {
+  "Aloft Novena": [
+   "WvuQKDKPJS0",
+   "Aloft Hotel Novena Singapore Review: Room Tour, Breakfast & Amenities"
+  ]
+ }
 }

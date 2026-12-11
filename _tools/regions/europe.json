@@ -1,11 +1,25 @@
 {
- "regions": ["France", "Switzerland", "Germany", "Austria", "Italy"],
+ "regions": [
+  "France",
+  "Switzerland",
+  "Germany",
+  "Austria",
+  "Italy"
+ ],
  "place": "Europe",
- "pin": ["Adventure Guesthouse", "Friedrich Boutique", "Waldhouse Igls", "Airbnb apartment", "Perdiana House"],
+ "pin": [
+  "Adventure Guesthouse",
+  "Friedrich Boutique",
+  "Waldhouse Igls",
+  "Airbnb apartment",
+  "Perdiana House"
+ ],
  "title": "Where to Stay in Europe with Family: Apartments & Hotels for Indian Vegetarians (Paris, Interlaken, Freiburg, Innsbruck) | VegStroller",
  "h1": "Where to Stay in Europe with Family: Apartments & Hotels for Indian Vegetarians",
  "description": "Where an Indian vegetarian family stayed on a 26-day Europe trip: apartments and guesthouses in Paris, Interlaken, Freiburg, Innsbruck and Genoa with kitchens, transport access and honest notes.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "images/home/trip-interlaken-family.jpg",
  "hero_alt": "A family looking out at the mountains near Interlaken, Switzerland, seen from behind",
  "answer": "<p><strong>Short answer:</strong> for a vegetarian family in Europe, book <strong>apartments with a kitchen, close to a bus, tram or train stop</strong>. On our 26-day trip, being able to cook simple Indian meals saved money and stress, and staying near transport made moving with kids easy.</p><p>Our favourites: <a href=\"#friedrich-boutique\">Friedrich Boutique</a> in Freiburg (across from a tram stop, Indian grocery stores nearby), <a href=\"#waldhouse-igls\">Waldhouse Igls</a> near Innsbruck (pool, spa, garden, full kitchen) and <a href=\"#adventure-guesthouse\">Adventure Guesthouse</a> in Interlaken (beautiful views, walkable to the station, but no lift and no kitchen).</p>",
@@ -17,20 +31,56 @@
   "Perdiana House": "A kitchen and easy access to Genoa port"
  },
  "areas": [
-  {"name": "Paris: near the metro, or near Disneyland", "text": "For sightseeing, stay walkable to a metro station; friends loved an Airbnb with an Eiffel Tower view. For Disneyland days, our Airbnb near Disneyland had a direct bus to the park in about 25 minutes and was 30–40 minutes from CDG airport."},
-  {"name": "Interlaken, Switzerland", "text": "Stay walkable to the bus stand and railway station so day trips to Jungfraujoch and Lucerne are easy. Adventure Guesthouse is 5–7 minutes from the station, with grocery stores and Indian food joints nearby."},
-  {"name": "Freiburg and the Black Forest, Germany", "text": "Freiburg makes a great base for Lake Titisee and the Black Forest. Friedrich Boutique is across the road from a tram stop and close to Indian grocery stores and food joints."},
-  {"name": "Innsbruck, Austria", "text": "Waldhouse Igls, in a quiet village above Innsbruck, is 2–3 minutes from a bus stop, with a garden, pool, spa and children's parks nearby. It is 15–20 minutes from the city centre."},
-  {"name": "Genoa, Italy: for a cruise", "text": "Perdiana House is 15 minutes by car from Genoa's railway station and port, which made it an easy stop before our Mediterranean cruise."}
+  {
+   "name": "Paris: near the metro, or near Disneyland",
+   "text": "For sightseeing, stay walkable to a metro station; friends loved an Airbnb with an Eiffel Tower view. For Disneyland days, our Airbnb near Disneyland had a direct bus to the park in about 25 minutes and was 30–40 minutes from CDG airport."
+  },
+  {
+   "name": "Interlaken, Switzerland",
+   "text": "Stay walkable to the bus stand and railway station so day trips to Jungfraujoch and Lucerne are easy. Adventure Guesthouse is 5–7 minutes from the station, with grocery stores and Indian food joints nearby."
+  },
+  {
+   "name": "Freiburg and the Black Forest, Germany",
+   "text": "Freiburg makes a great base for Lake Titisee and the Black Forest. Friedrich Boutique is across the road from a tram stop and close to Indian grocery stores and food joints."
+  },
+  {
+   "name": "Innsbruck, Austria",
+   "text": "Waldhouse Igls, in a quiet village above Innsbruck, is 2–3 minutes from a bus stop, with a garden, pool, spa and children's parks nearby. It is 15–20 minutes from the city centre."
+  },
+  {
+   "name": "Genoa, Italy: for a cruise",
+   "text": "Perdiana House is 15 minutes by car from Genoa's railway station and port, which made it an easy stop before our Mediterranean cruise."
+  }
  ],
  "food": "<ul><li><strong>Cook your own:</strong> most of our stays had equipped kitchens; carry instant Indian meals, masalas and dry snacks from home.</li><li><strong>Freiburg:</strong> Indian grocery stores and Indian food joints near Friedrich Boutique.</li><li><strong>Interlaken:</strong> grocery stores and Indian food joints near Adventure Guesthouse.</li><li><strong>Paris:</strong> both Airbnbs were close to grocery stores; one included a welcome basket and breakfast.</li></ul><p>More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Count bathrooms, not just beds.</strong> Freiburg's 2BHK slept 6 but had only one bathroom; the 1BHK had a separate extra toilet.</li><li><strong>Check for lifts.</strong> Adventure Guesthouse has no lift and 3–4 floors of narrow steps; at Perdiana House the lift starts from the first floor.</li><li><strong>Hot water runs out.</strong> With 6 of us at the Disneyland Airbnb, the hot water ran out on day 2. Ask the host about the tank size.</li><li><strong>Pack toiletries.</strong> Many apartments don't provide soap or body wash.</li><li><strong>Check the stove.</strong> Two burners instead of four slows down cooking for a big family.</li></ul>",
  "faqs": [
-  {"q": "Should an Indian vegetarian family stay in hotels or apartments in Europe?", "a": "Apartments with a kitchen, in our experience. Cooking simple Indian meals saves money and stress, and many apartments also have washing machines, which helps on a long trip."},
-  {"q": "Where should we stay in Interlaken with family?", "a": "Somewhere walkable to the bus stand and railway station. We stayed at Adventure Guesthouse: beautiful views, 5–7 minutes from the station, near grocery stores and Indian food joints. It has no lift or kitchen."},
-  {"q": "Where should we stay for Disneyland Paris?", "a": "Near a direct bus or train to the park. Our Airbnb near Disneyland had a direct bus (about 25 minutes), a kitchen, a washing machine and a lift, 30–40 minutes from CDG airport."},
-  {"q": "Can you find Indian groceries in Freiburg?", "a": "Yes. Friedrich Boutique, where we stayed, is close to Indian grocery stores and Indian food joints, as well as a mall and a children's park."},
-  {"q": "Where should we stay near Innsbruck with kids?", "a": "Waldhouse Igls, a clean, safe apartment property with a garden, pool and spa, near trek routes and children's parks, and 2–3 minutes from a bus stop into Innsbruck (15–20 minutes away)."}
+  {
+   "q": "Should an Indian vegetarian family stay in hotels or apartments in Europe?",
+   "a": "Apartments with a kitchen, in our experience. Cooking simple Indian meals saves money and stress, and many apartments also have washing machines, which helps on a long trip."
+  },
+  {
+   "q": "Where should we stay in Interlaken with family?",
+   "a": "Somewhere walkable to the bus stand and railway station. We stayed at Adventure Guesthouse: beautiful views, 5–7 minutes from the station, near grocery stores and Indian food joints. It has no lift or kitchen."
+  },
+  {
+   "q": "Where should we stay for Disneyland Paris?",
+   "a": "Near a direct bus or train to the park. Our Airbnb near Disneyland had a direct bus (about 25 minutes), a kitchen, a washing machine and a lift, 30–40 minutes from CDG airport."
+  },
+  {
+   "q": "Can you find Indian groceries in Freiburg?",
+   "a": "Yes. Friedrich Boutique, where we stayed, is close to Indian grocery stores and Indian food joints, as well as a mall and a children's park."
+  },
+  {
+   "q": "Where should we stay near Innsbruck with kids?",
+   "a": "Waldhouse Igls, a clean, safe apartment property with a garden, pool and spa, near trek routes and children's parks, and 2–3 minutes from a bus stop into Innsbruck (15–20 minutes away)."
+  }
  ],
- "related": "Read our <a href=\"europe-26days-blueprint.html\" style=\"color: var(--gold);\">26-day Europe itinerary for Indian families</a> and the <a href=\"europe-ep1-blueprint.html\" style=\"color: var(--gold);\">Europe trip planning series</a>."
+ "related": "Read our <a href=\"europe-26days-blueprint.html\" style=\"color: var(--gold);\">26-day Europe itinerary for Indian families</a> and the <a href=\"europe-ep1-blueprint.html\" style=\"color: var(--gold);\">Europe trip planning series</a>.",
+ "stay_videos": {
+  "Friedrich Boutique": [
+   "RN9Ec3ZzieA",
+   "Boutique Aparthotel Friedrich, Freiburg: Our Europe Trip Stay"
+  ]
+ }
 }

@@ -255,6 +255,7 @@
         color: var(--charcoal);
         transform: translateY(-3px);
     }
+    /* table-scroll-fix */ .article-content table { display: block; overflow-x: auto; max-width: 100%; }
 </style>
     <!-- Stay22 affiliate script -->
     <script>
@@ -352,9 +353,7 @@
 <h3>Which option did VegStroller choose?</h3>
 <p>We planned our own trip. It let us visit 3–4 countries at our own pace, cook vegetarian meals and fit in experiences a package would never include. See our <a href="europe-26days-blueprint.html">26-day Europe itinerary</a>.</p>
 <p><em>Check out the full video breakdown below:</em></p>
-        <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
-            <iframe src="https://www.youtube-nocookie.com/embed/GbEiKrXXDqk" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allowfullscreen title="YouTube video"></iframe>
-        </div>
+        <div class="yt-lite" data-id="GbEiKrXXDqk" data-title="Europe Trip Planning Ep 1: Tour Company or Self-Planned"><img src="https://i.ytimg.com/vi/GbEiKrXXDqk/hqdefault.jpg" loading="lazy" alt="Europe Trip Planning Ep 1: Tour Company or Self-Planned" width="480" height="360"><button type="button" aria-label="Play video: Europe Trip Planning Ep 1: Tour Company or Self-Planned">▶</button><span class="yt-cap">▶ Europe Trip Planning Ep 1: Tour Company or Self-Planned</span></div>
 
     </div>
 <div class="cta-banner">
@@ -399,5 +398,7 @@
         }
     };
 </script>
+<style id="yt-lite-css">.yt-lite{position:relative;aspect-ratio:16/9;max-width:100%;background:#000;cursor:pointer;margin:16px 0;overflow:hidden}.yt-lite img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}.yt-lite button{position:absolute;inset:0;margin:auto;width:68px;height:48px;border:0;border-radius:12px;background:#c4302b;color:#fff;font-size:22px;cursor:pointer}.yt-lite .yt-cap{position:absolute;left:0;right:0;bottom:0;padding:8px 12px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}.yt-lite iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+<script id="yt-lite-js">document.addEventListener('click',function(e){var d=e.target.closest('.yt-lite');if(!d||d.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+d.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=d.dataset.title;d.innerHTML='';d.appendChild(f);});</script>
 </body>
 </html>

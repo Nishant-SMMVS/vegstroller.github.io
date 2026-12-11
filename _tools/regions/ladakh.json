@@ -1,11 +1,22 @@
 {
- "regions": ["Ladakh"],
+ "regions": [
+  "Ladakh"
+ ],
  "place": "Ladakh",
- "pin": ["Pal Hotel", "Togochey", "Thangzing House", "Grand Dragon (Leh)", "Sia-La Guest House", "Organic Boutique Hotel"],
+ "pin": [
+  "Pal Hotel",
+  "Togochey",
+  "Thangzing House",
+  "Grand Dragon (Leh)",
+  "Sia-La Guest House",
+  "Organic Boutique Hotel"
+ ],
  "title": "Where to Stay in Ladakh with Family: Leh, Nubra & Pangong Hotels (2027) | VegStroller",
  "h1": "Where to Stay in Ladakh with Family: Leh, Nubra & Pangong (2027)",
  "description": "Where families should stay in Ladakh: hotels in Leh, Nubra Valley and Pangong with honest notes from our 2024 and 2025 trips, heating, oxygen and food details, and FAQs.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "",
  "answer": "<p><strong>Short answer:</strong> in <strong>Leh</strong>, stay somewhere with <strong>central heating and oxygen on hand</strong>. <a href=\"#pal-hotel\">Pal Hotel</a>, where we stayed in 2025, has both, plus Himalayan views and good food, a 10–15 minute walk from Leh market. <a href=\"#togochey\">Togochey</a> (our 2024 stay) is similar, but the walk back up from the market is steep, and it opens only from May.</p><p>At <strong>Pangong</strong>, <a href=\"#thangzing-house\">Thangzing House</a> was the best stay of my wife's 2025 trip, for its lake views and warm hosts. For 5-star comfort in Leh with a doctor on call and a Jain menu, <a href=\"#grand-dragon-leh\">The Grand Dragon</a> was recommended to us.</p>",
  "quick": "<ul><li><strong>Where we stayed:</strong> Pal Hotel (2025) and Togochey (2024) in Leh; Thangzing House at Pangong (my wife, 2025)</li><li><strong>Best for cold nights:</strong> <a href=\"#pal-hotel\">Pal Hotel</a> or <a href=\"#grand-dragon-leh\">The Grand Dragon</a> (central heating)</li><li><strong>Best for strict vegetarians:</strong> <a href=\"#grand-dragon-leh\">The Grand Dragon</a> (dedicated Jain menu)</li><li><strong>Best at Pangong:</strong> <a href=\"#thangzing-house\">Thangzing House</a> (lake views from the rooms)</li><li><strong>Budget in Leh:</strong> <a href=\"#sia-la-guest-house\">Sia-La Guest House</a></li><li><strong>Nubra:</strong> <a href=\"#organic-boutique-hotel\">Organic Boutique Hotel</a>, near the Hunder sand dunes</li></ul>",
@@ -18,18 +29,47 @@
   "Organic Boutique Hotel": "1–2 nights near the Hunder sand dunes"
  },
  "areas": [
-  {"name": "Leh: your base to acclimatise", "text": "Spend your first nights in Leh. Pal Hotel and Togochey are a 10–15 minute walk from the market and keep oxygen cylinders; Sia-La Guest House is 5–10 minutes away. Togochey is uphill, so the walk back can be tiring at altitude."},
-  {"name": "Nubra Valley (Hunder): sand dunes", "text": "One or two nights is enough. Organic Boutique Hotel is near the Hunder sand dunes; in the cold season, choose a room over a tent and confirm heaters before you check in. Organic Village Retreat is on our list."},
-  {"name": "Pangong: the lake", "text": "Thangzing House is in Man village, a little beyond the Shooting Point, with lake views from the rooms. Tell your driver in advance and agree on the fare, since it's past where most stop."}
+  {
+   "name": "Leh: your base to acclimatise",
+   "text": "Spend your first nights in Leh. Pal Hotel and Togochey are a 10–15 minute walk from the market and keep oxygen cylinders; Sia-La Guest House is 5–10 minutes away. Togochey is uphill, so the walk back can be tiring at altitude."
+  },
+  {
+   "name": "Nubra Valley (Hunder): sand dunes",
+   "text": "One or two nights is enough. Organic Boutique Hotel is near the Hunder sand dunes; in the cold season, choose a room over a tent and confirm heaters before you check in. Organic Village Retreat is on our list."
+  },
+  {
+   "name": "Pangong: the lake",
+   "text": "Thangzing House is in Man village, a little beyond the Shooting Point, with lake views from the rooms. Tell your driver in advance and agree on the fare, since it's past where most stop."
+  }
  ],
  "food": "<ul><li><strong>The Grand Dragon (Leh):</strong> a multi-cuisine buffet that is among the safest choices for kids, with a dedicated Jain menu. The restaurant serves both veg and non-veg.</li><li><strong>Pal Hotel and Togochey (Leh):</strong> in-house restaurants with good food.</li><li><strong>Thangzing House (Pangong):</strong> hot, delicious home-style food.</li><li><strong>Sia-La Guest House (Leh):</strong> hot parathas at breakfast.</li></ul><p>More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Heating matters.</strong> Central heating (Pal Hotel, The Grand Dragon) makes a real difference on cold nights, though our first night at Pal got a bit too warm under heavy blankets, and we opened a window.</li><li><strong>Get heater promises in writing.</strong> At one Nubra stay, heaters promised at booking weren't given because it was \"not cold\". Confirm with the owner before checking in.</li><li><strong>Check stairs and toilets.</strong> Sia-La has narrow stairs and no lift; Thangzing House has an Indian-style toilet.</li><li><strong>Double-check the hotel name.</strong> There's a Sia-La Guest House and a Sia Residency in Leh; when family members reached the wrong one at 10 pm, the Sia-La owner kindly drove over to fetch them.</li><li><strong>Check opening months.</strong> Togochey opens only from May.</li></ul>",
  "faqs": [
-  {"q": "Which Leh hotel is best for families?", "a": "Pal Hotel, where we stayed in 2025: central heating, Himalayan views, good food, oxygen cylinders and a 10–15 minute walk to Leh market. For 5-star comfort, The Grand Dragon has central heating, a doctor on call and a Jain menu."},
-  {"q": "Do Ladakh hotels have heating?", "a": "Some do. Pal Hotel and The Grand Dragon in Leh have central heating; several guesthouses and homestays offer room heaters in the cold season. Confirm heaters with the owner before you check in."},
-  {"q": "Is vegetarian food easy to find in Ladakh?", "a": "In Leh, yes: hotel restaurants serve good vegetarian food, and The Grand Dragon has a dedicated Jain menu. In Nubra and Pangong you rely on your stay, so ask what they cook."},
-  {"q": "Where should we stay at Pangong?", "a": "Thangzing House in Man village, a little beyond the Shooting Point: lake views from the rooms, warm hosts, heaters and hot food. Agree the extra distance with your driver in advance."},
-  {"q": "Do Leh hotels keep oxygen cylinders?", "a": "Pal Hotel and Togochey, where we stayed, both have oxygen cylinders available. Ask your hotel before booking if anyone in your family is sensitive to altitude."}
+  {
+   "q": "Which Leh hotel is best for families?",
+   "a": "Pal Hotel, where we stayed in 2025: central heating, Himalayan views, good food, oxygen cylinders and a 10–15 minute walk to Leh market. For 5-star comfort, The Grand Dragon has central heating, a doctor on call and a Jain menu."
+  },
+  {
+   "q": "Do Ladakh hotels have heating?",
+   "a": "Some do. Pal Hotel and The Grand Dragon in Leh have central heating; several guesthouses and homestays offer room heaters in the cold season. Confirm heaters with the owner before you check in."
+  },
+  {
+   "q": "Is vegetarian food easy to find in Ladakh?",
+   "a": "In Leh, yes: hotel restaurants serve good vegetarian food, and The Grand Dragon has a dedicated Jain menu. In Nubra and Pangong you rely on your stay, so ask what they cook."
+  },
+  {
+   "q": "Where should we stay at Pangong?",
+   "a": "Thangzing House in Man village, a little beyond the Shooting Point: lake views from the rooms, warm hosts, heaters and hot food. Agree the extra distance with your driver in advance."
+  },
+  {
+   "q": "Do Leh hotels keep oxygen cylinders?",
+   "a": "Pal Hotel and Togochey, where we stayed, both have oxygen cylinders available. Ask your hotel before booking if anyone in your family is sensitive to altitude."
+  }
  ],
- "related": "Browse all our family stays across India and abroad, or read our trip Blueprints."
+ "related": "Browse all our family stays across India and abroad, or read our trip Blueprints.",
+ "featured_video": {
+  "id": "EjdNOgppeus",
+  "title": "Don't take your kids to Ladakh until you know this",
+  "heading": "taking kids to Ladakh"
+ }
 }

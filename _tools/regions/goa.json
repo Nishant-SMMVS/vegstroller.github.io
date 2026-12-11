@@ -1,11 +1,24 @@
 {
- "regions": ["Goa"],
+ "regions": [
+  "Goa"
+ ],
  "place": "Goa",
- "pin": ["Cidade De Goa Heritage", "Beleza By The Beach", "Golden Tulip", "Taj Exotica Resort & Spa", "Lalit", "Blu Resort", "Cidade De Goa Horizon", "Taj Fort Aguada Resort & Spa"],
+ "pin": [
+  "Cidade De Goa Heritage",
+  "Beleza By The Beach",
+  "Golden Tulip",
+  "Taj Exotica Resort & Spa",
+  "Lalit",
+  "Blu Resort",
+  "Cidade De Goa Horizon",
+  "Taj Fort Aguada Resort & Spa"
+ ],
  "title": "Where to Stay in Goa with Family: North vs Central vs South Goa Resorts (2027) | VegStroller",
  "h1": "Where to Stay in Goa with Family: North vs Central vs South Goa (2027)",
  "description": "Where Indian families should stay in Goa with kids: North, Central or South Goa, 8 resorts with private beaches and kids' activities, with honest notes from our stays at Cidade de Goa, Beleza and Golden Tulip.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "",
  "answer": "<p><strong>Short answer:</strong> for a relaxed family holiday, stay at a <strong>beach resort in Central or South Goa</strong>, where private beaches and kids' activities mean you barely need to leave. We loved <a href=\"#cidade-de-goa-heritage\">Cidade de Goa Heritage</a> near Dona Paula: a Taj resort with a private beach, a kids' play area, a sports room and water sports, 15 minutes from Panaji.</p><p>In South Goa, we stayed at <a href=\"#beleza-by-the-beach\">Beleza By The Beach</a> (private beach, spacious rooms; the food was only okay). For North Goa's beaches and buzz, <a href=\"#golden-tulip\">Golden Tulip</a> in Candolim is a comfortable, peaceful base, best with your own car.</p>",
  "quick": "<ul><li><strong>Where we stayed:</strong> Cidade de Goa Heritage (Central), Beleza By The Beach (South), Golden Tulip (North)</li><li><strong>Best for kids:</strong> <a href=\"#cidade-de-goa-heritage\">Cidade de Goa Heritage</a> (play area, sports room, private beach)</li><li><strong>Top of our bucket list:</strong> <a href=\"#taj-exotica-resort-spa\">Taj Exotica</a> (South Goa) and <a href=\"#lalit\">The Lalit</a> (Palolem)</li><li><strong>Best North Goa base:</strong> <a href=\"#golden-tulip\">Golden Tulip</a>, Candolim</li><li><strong>Space for kids to run:</strong> <a href=\"#blu-resort\">Blu Resort</a>, Vagator</li><li><strong>Getting around:</strong> have your own car or a rental for anything outside the resort</li></ul>",
@@ -19,19 +32,52 @@
   "Cidade De Goa Horizon": "Infinity pool, with the Heritage beach a shuttle away"
  },
  "areas": [
-  {"name": "Central Goa (Dona Paula, near Panaji): best all-rounder", "text": "Cidade de Goa Heritage and Horizon sit on Vainguinim Beach, about 15 minutes from Panaji. You get a resort with a private beach, and Panaji's sights and restaurants are close. The public road is about 1 km away, so plan on cabs or a car."},
-  {"name": "South Goa (Benaulim, Colva, Palolem): calm beaches", "text": "Quieter, cleaner beaches and big resorts: Taj Exotica at Benaulim, Beleza at Colva/Betalbatim, and The Lalit at Palolem. Palolem is at the far south, about 2 hours from the airport. You'll want a car to explore outside the resort."},
-  {"name": "North Goa (Candolim, Vagator): beaches and buzz", "text": "Livelier, with more cafés, markets and nightlife. Golden Tulip in Candolim is in a peaceful pocket 5–10 minutes from the beach, and Blu Resort near Vagator has cottages and open space. Taj Fort Aguada is on our list."}
+  {
+   "name": "Central Goa (Dona Paula, near Panaji): best all-rounder",
+   "text": "Cidade de Goa Heritage and Horizon sit on Vainguinim Beach, about 15 minutes from Panaji. You get a resort with a private beach, and Panaji's sights and restaurants are close. The public road is about 1 km away, so plan on cabs or a car."
+  },
+  {
+   "name": "South Goa (Benaulim, Colva, Palolem): calm beaches",
+   "text": "Quieter, cleaner beaches and big resorts: Taj Exotica at Benaulim, Beleza at Colva/Betalbatim, and The Lalit at Palolem. Palolem is at the far south, about 2 hours from the airport. You'll want a car to explore outside the resort."
+  },
+  {
+   "name": "North Goa (Candolim, Vagator): beaches and buzz",
+   "text": "Livelier, with more cafés, markets and nightlife. Golden Tulip in Candolim is in a peaceful pocket 5–10 minutes from the beach, and Blu Resort near Vagator has cottages and open space. Taj Fort Aguada is on our list."
+  }
  ],
  "food": "<p>Goa's beach shacks lean towards seafood, so most vegetarian families rely on their resort and a few trusted restaurants. What we found:</p><ul><li><strong>Golden Tulip (Candolim):</strong> decent food.</li><li><strong>Beleza By The Beach (South Goa):</strong> the food was okay-ish; a few shacks and eating places are nearby.</li><li><strong>Blu Resort (Vagator):</strong> recommended to us for decent food.</li></ul><p>Tell your resort kitchen on arrival if you need Jain food or separate vegetarian preparation. More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Have a vehicle.</strong> Most family resorts in Goa are away from the main road, so a car or rental makes outings easy.</li><li><strong>Pick the resort, then the region.</strong> With a private beach and kids' activities, you may hardly leave, so choose the stay first.</li><li><strong>Ask about shared amenities.</strong> Cidade de Goa Heritage and Horizon share facilities by free shuttle; Horizon's guests use the Heritage beach.</li><li><strong>Check what's paid.</strong> At Cidade de Goa Heritage, badminton and tennis are charged separately.</li><li><strong>Far south means a long transfer.</strong> Palolem is about 2 hours from the airport.</li></ul>",
  "faqs": [
-  {"q": "Is North Goa or South Goa better for families?", "a": "For a relaxed holiday with young kids, South or Central Goa: calmer beaches and resorts with private beaches and kids' activities. North Goa suits families who want cafés, markets and more going on."},
-  {"q": "Which Goa resort is best for kids?", "a": "Of the places we stayed, Cidade de Goa Heritage: a private beach, a kids' play area with slides, a sports room with table tennis, foosball, air hockey and PlayStation, water sports and a pool. Taj Exotica and The Lalit are also strong on kids' activities."},
-  {"q": "Which Goa resorts have a private beach?", "a": "Cidade de Goa Heritage, Taj Exotica, Beleza By The Beach and The Lalit all have private, clean beaches."},
-  {"q": "Do we need a car in Goa with kids?", "a": "It helps. Most family resorts, including Golden Tulip, Beleza and Cidade de Goa, are away from the main road, so a car or rental makes outings much easier."},
-  {"q": "How far is Palolem from Goa airport?", "a": "About 2 hours. The Lalit at Palolem is at the far south of Goa, so plan a longer transfer."},
-  {"q": "Is Cidade de Goa Heritage or Horizon better for families?", "a": "Heritage, for the private beach and resort feel. Horizon is more of a fully enclosed, air-conditioned business hotel with an infinity pool; its guests reach the beach by a free 5-minute shuttle to Heritage."}
+  {
+   "q": "Is North Goa or South Goa better for families?",
+   "a": "For a relaxed holiday with young kids, South or Central Goa: calmer beaches and resorts with private beaches and kids' activities. North Goa suits families who want cafés, markets and more going on."
+  },
+  {
+   "q": "Which Goa resort is best for kids?",
+   "a": "Of the places we stayed, Cidade de Goa Heritage: a private beach, a kids' play area with slides, a sports room with table tennis, foosball, air hockey and PlayStation, water sports and a pool. Taj Exotica and The Lalit are also strong on kids' activities."
+  },
+  {
+   "q": "Which Goa resorts have a private beach?",
+   "a": "Cidade de Goa Heritage, Taj Exotica, Beleza By The Beach and The Lalit all have private, clean beaches."
+  },
+  {
+   "q": "Do we need a car in Goa with kids?",
+   "a": "It helps. Most family resorts, including Golden Tulip, Beleza and Cidade de Goa, are away from the main road, so a car or rental makes outings much easier."
+  },
+  {
+   "q": "How far is Palolem from Goa airport?",
+   "a": "About 2 hours. The Lalit at Palolem is at the far south of Goa, so plan a longer transfer."
+  },
+  {
+   "q": "Is Cidade de Goa Heritage or Horizon better for families?",
+   "a": "Heritage, for the private beach and resort feel. Horizon is more of a fully enclosed, air-conditioned business hotel with an infinity pool; its guests reach the beach by a free 5-minute shuttle to Heritage."
+  }
  ],
- "related": "Browse all our family stays across India and abroad, or read our trip Blueprints."
+ "related": "Browse all our family stays across India and abroad, or read our trip Blueprints.",
+ "stay_videos": {
+  "Cidade De Goa Heritage": [
+   "iygdr0Jdm7A",
+   "Cidade De Goa Heritage: Honest Review"
+  ]
+ }
 }

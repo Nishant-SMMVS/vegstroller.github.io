@@ -1,11 +1,29 @@
 {
- "regions": ["Maharashtra"],
+ "regions": [
+  "Maharashtra"
+ ],
  "place": "Maharashtra",
- "pin": ["Serene Eco Village", "The Green Gate Resort", "Fountain", "Oxford Golf Resort", "Prana Resort", "Gypsy Soul", "Goldfinch villa by Aaramghar Stays", "Nirmaan Bungalow", "The Fern Residency", "Taj Santa Cruz", "Taj President", "Blue Diamond", "Parc Estique"],
+ "pin": [
+  "Serene Eco Village",
+  "The Green Gate Resort",
+  "Fountain",
+  "Oxford Golf Resort",
+  "Prana Resort",
+  "Gypsy Soul",
+  "Goldfinch villa by Aaramghar Stays",
+  "Nirmaan Bungalow",
+  "The Fern Residency",
+  "Taj Santa Cruz",
+  "Taj President",
+  "Blue Diamond",
+  "Parc Estique"
+ ],
  "title": "Family Resorts near Pune & Mumbai: Where to Stay in Mahabaleshwar, Lonavala, Mulshi & Kashid (2027) | VegStroller",
  "h1": "Family Resorts near Pune & Mumbai: Where to Stay in Mahabaleshwar, Lonavala, Mulshi & Kashid (2027)",
  "description": "Weekend getaways with kids from a Pune family: 26 resorts, villas and hotels across Mulshi, Panshet, Mahabaleshwar, Panchgani, Lonavala, Kashid, Pune and Mumbai, with honest notes from the 13 we stayed at, including pure-veg resorts.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "images/stays/maharashtra-mahabaleshwar.jpg",
  "hero_alt": "A family walking on a forest path in Mahabaleshwar, seen from behind",
  "answer": "<p><strong>Short answer:</strong> we live in Pune, so these are our own weekend escapes. For a <strong>pure-veg resort</strong> close to Pune, pick <a href=\"#serene-eco-village\">Serene Eco Village</a> (farm, trails and tree houses) or <a href=\"#the-green-gate-resort\">The Green Gate Resort</a> (Mulshi lake views from every room). For a hill-station weekend with kids, <a href=\"#fountain\">Fountain</a> in Mahabaleshwar (Taj group) has more games and activities than we could get through.</p><p>For one fun night out of Pune, <a href=\"#prana-resort\">Prana Resort</a> (zipline, Burma bridge, live music) and <a href=\"#gypsy-soul\">Gypsy Soul</a> (glamping, open-air movies, midnight Maggi) are easy wins. For a big family group, <a href=\"#goldfinch-villa-by-aaramghar-stays\">Goldfinch Villa</a> in Lonavala sleeps up to 12 and has a temperature-controlled pool.</p>",
@@ -29,22 +47,88 @@
   "Saffron Stays Alma Grove": "A relaxed family stay in Kashid with good food"
  },
  "areas": [
-  {"name": "Around Pune (Mulshi, Panshet, Dhanep, Lavale, Ravet): one-night escapes", "text": "Most of our favourite short breaks are within easy reach of Pune: The Green Gate Resort on Mulshi lake, Gypsy Soul at Panshet, Serene Eco Village at Dhanep near Torna fort, Oxford Golf Resort at Lavale and Prana Resort at Ravet. Expect weak mobile networks at some, which is part of the charm."},
-  {"name": "Mahabaleshwar and Panchgani: the classic hill weekend", "text": "Fountain (Taj group) is a 10–15 minute walk from Mahabaleshwar market and has the most for kids to do. For a private villa, Nirmaan Bungalow sits at the base of Panchgani, a 10-minute walk from Vitthal Kamath and a 10-minute drive from Mapro Garden (you'll need a car for Mahabaleshwar), and Gold Mist is a 3BHK villa near Elephant's Head and Arthur's Seat."},
-  {"name": "Lonavala: for big family groups", "text": "Villas suit large groups here. Goldfinch Villa on the old highway sleeps up to 12, with a temperature-controlled pool and games. Dellas Resort and Princess Vista are on our list."},
-  {"name": "Kashid: for a beach weekend", "text": "Prakruti Resort is beach-facing, with a spa and pool, and Saffron Stays Alma Grove was recommended for its good food and relaxed feel."},
-  {"name": "Mumbai: for city stays", "text": "The Fern Residency in Chembur gives free access to Acres Club's sports and kids' play area. Taj Santa Cruz is minutes from the airport, and Taj President is in Colaba, close to South Mumbai's sights."},
-  {"name": "Pune city (East Pune)", "text": "For exploring Pune itself, Blue Diamond in Koregaon Park and Parc Estique in Viman Nagar are close to the airport, malls and cafés. Both suit a city visit more than a resort holiday."}
+  {
+   "name": "Around Pune (Mulshi, Panshet, Dhanep, Lavale, Ravet): one-night escapes",
+   "text": "Most of our favourite short breaks are within easy reach of Pune: The Green Gate Resort on Mulshi lake, Gypsy Soul at Panshet, Serene Eco Village at Dhanep near Torna fort, Oxford Golf Resort at Lavale and Prana Resort at Ravet. Expect weak mobile networks at some, which is part of the charm."
+  },
+  {
+   "name": "Mahabaleshwar and Panchgani: the classic hill weekend",
+   "text": "Fountain (Taj group) is a 10–15 minute walk from Mahabaleshwar market and has the most for kids to do. For a private villa, Nirmaan Bungalow sits at the base of Panchgani, a 10-minute walk from Vitthal Kamath and a 10-minute drive from Mapro Garden (you'll need a car for Mahabaleshwar), and Gold Mist is a 3BHK villa near Elephant's Head and Arthur's Seat."
+  },
+  {
+   "name": "Lonavala: for big family groups",
+   "text": "Villas suit large groups here. Goldfinch Villa on the old highway sleeps up to 12, with a temperature-controlled pool and games. Dellas Resort and Princess Vista are on our list."
+  },
+  {
+   "name": "Kashid: for a beach weekend",
+   "text": "Prakruti Resort is beach-facing, with a spa and pool, and Saffron Stays Alma Grove was recommended for its good food and relaxed feel."
+  },
+  {
+   "name": "Mumbai: for city stays",
+   "text": "The Fern Residency in Chembur gives free access to Acres Club's sports and kids' play area. Taj Santa Cruz is minutes from the airport, and Taj President is in Colaba, close to South Mumbai's sights."
+  },
+  {
+   "name": "Pune city (East Pune)",
+   "text": "For exploring Pune itself, Blue Diamond in Koregaon Park and Parc Estique in Viman Nagar are close to the airport, malls and cafés. Both suit a city visit more than a resort holiday."
+  }
  ],
  "food": "<ul><li><strong>Pure-veg kitchens:</strong> Serene Eco Village and The Green Gate Resort both run pure-veg in-house restaurants with good taste and decent choice.</li><li><strong>Villas with a cook:</strong> at Nirmaan Bungalow and Gold Mist, an in-house cook prepares fresh meals; Goldfinch Villa served us amazing meals.</li><li><strong>Book meals with the room at remote resorts:</strong> Oxford Golf Resort is 2–3 km off the main road, so we ate every meal there.</li><li><strong>Prana Resort:</strong> its lakeside restaurant serves veg and non-veg food; when we visited, a veg-only restaurant was planned.</li><li><strong>Panchgani:</strong> Vitthal Kamath is a 10-minute walk from Nirmaan Bungalow.</li><li><strong>Taj President, Mumbai:</strong> don't miss the high tea if your package includes it.</li></ul><p>More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Check the stairs in villas.</strong> At Goldfinch Villa, three of the four bedrooms are on the 2nd floor, which is hard for grandparents or anyone with knee problems.</li><li><strong>Ask about extra beds.</strong> Queen beds fit two adults; Oxford Golf Resort allows a maximum of 3 guests per room and charges extra for a child aged 5–12.</li><li><strong>Pack sports clothes.</strong> Oxford Golf Resort won't let you on the courts without sports attire, and The Fern Residency's squash court needs rubber-soled shoes.</li><li><strong>Expect a weak signal</strong> at The Green Gate Resort and parts of Serene Eco Village.</li><li><strong>Choose a private bathroom</strong> at Gypsy Soul if you're with kids.</li><li><strong>Adventure activities cost extra</strong> at Prana Resort, even for guests.</li></ul>",
  "faqs": [
-  {"q": "What are the best family resorts near Pune for a weekend?", "a": "From our own stays: Serene Eco Village and The Green Gate Resort for pure-veg food and nature, Oxford Golf Resort for sports and suites, and Prana Resort or Gypsy Soul for one fun night with activities, live music and open-air shows."},
-  {"q": "Which resorts near Pune are pure vegetarian?", "a": "Serene Eco Village (Dhanep, near Torna fort) and The Green Gate Resort (Mulshi) both have pure-veg in-house restaurants."},
-  {"q": "Where should a family stay in Mahabaleshwar?", "a": "Fountain, a Taj group hotel 10–15 minutes' walk from the market, with indoor and outdoor games, stargazing and family rooms that sleep four. For a private villa, try Nirmaan Bungalow in Panchgani or Gold Mist near Elephant's Head."},
-  {"q": "Which Lonavala villa suits a big family group?", "a": "Goldfinch Villa by Aaramghar Stays sleeps up to 12 in 4 bedrooms, with a temperature-controlled pool, snooker and amazing meals. Most bedrooms are upstairs, so it is less suited to elders."},
-  {"q": "Where should a family stay in Mumbai?", "a": "The Fern Residency in Chembur, for big suites and free use of Acres Club's sports, pool and kids' play area. Taj Santa Cruz is ideal near the airport, and Taj President suits a stay in South Mumbai."},
-  {"q": "Is Oxford Golf Resort good for kids?", "a": "Yes, for a night: all rooms are suites, with TT, badminton, pickleball and squash courts, a kids' play area, a library and a pool, plus a golf practice area. It is remote, so add all meals to your booking."}
+  {
+   "q": "What are the best family resorts near Pune for a weekend?",
+   "a": "From our own stays: Serene Eco Village and The Green Gate Resort for pure-veg food and nature, Oxford Golf Resort for sports and suites, and Prana Resort or Gypsy Soul for one fun night with activities, live music and open-air shows."
+  },
+  {
+   "q": "Which resorts near Pune are pure vegetarian?",
+   "a": "Serene Eco Village (Dhanep, near Torna fort) and The Green Gate Resort (Mulshi) both have pure-veg in-house restaurants."
+  },
+  {
+   "q": "Where should a family stay in Mahabaleshwar?",
+   "a": "Fountain, a Taj group hotel 10–15 minutes' walk from the market, with indoor and outdoor games, stargazing and family rooms that sleep four. For a private villa, try Nirmaan Bungalow in Panchgani or Gold Mist near Elephant's Head."
+  },
+  {
+   "q": "Which Lonavala villa suits a big family group?",
+   "a": "Goldfinch Villa by Aaramghar Stays sleeps up to 12 in 4 bedrooms, with a temperature-controlled pool, snooker and amazing meals. Most bedrooms are upstairs, so it is less suited to elders."
+  },
+  {
+   "q": "Where should a family stay in Mumbai?",
+   "a": "The Fern Residency in Chembur, for big suites and free use of Acres Club's sports, pool and kids' play area. Taj Santa Cruz is ideal near the airport, and Taj President suits a stay in South Mumbai."
+  },
+  {
+   "q": "Is Oxford Golf Resort good for kids?",
+   "a": "Yes, for a night: all rooms are suites, with TT, badminton, pickleball and squash courts, a kids' play area, a library and a pool, plus a golf practice area. It is remote, so add all meals to your booking."
+  }
  ],
- "related": "Browse all our family stays across India and abroad, or read our trip Blueprints."
+ "related": "Browse all our family stays across India and abroad, or read our trip Blueprints.",
+ "stay_videos": {
+  "The Green Gate Resort": [
+   "7XXJ4xEDkSk",
+   "Green Gate Resort, Mulshi: Pure-Veg Weekend Getaway near Pune"
+  ],
+  "Fountain": [
+   "yhLs-8FvjOg",
+   "Taj Fountain Mahabaleshwar: Hotel Review"
+  ],
+  "Oxford Golf Resort": [
+   "3Zbg5QQglGI",
+   "Oxford Golf Resort Pune: Room Tour, Amenities & Breakfast"
+  ],
+  "The Fern Residency": [
+   "OXh7JCtPqpM",
+   "The Fern Residency Chembur, Mumbai: Room Tour & Breakfast"
+  ],
+  "Goldfinch villa by Aaramghar Stays": [
+   "lmxdaeuweLA",
+   "Goldfinch Lonavala by Aaramghar: Heated Pool & Games"
+  ],
+  "Prana Resort": [
+   "zOxdttgh8hM",
+   "Prana Resort Ravet, Pune: Breakfast Review"
+  ],
+  "Parc Estique": [
+   "eZjkCNVRbuQ",
+   "Hotel Parc Estique, Pune: Hotel Review"
+  ]
+ }
 }

@@ -2,6 +2,8 @@
 Usage: python3 _tools/build_where_to_stay.py daman
 Region copy (intro, areas, food, FAQs) lives in _tools/regions/<slug>.json."""
 import json, sys, html, re, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import yt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
 
@@ -24,6 +26,7 @@ def basis_label(b):
 def link(h):
     return h.get('website') or h.get('bookingLink') or (h.get('agodaLink') if h.get('agodaLink') not in (None, '', '#') else '')
 
+VIDEOS = {}
 def card(h):
     pros = ''.join(f'<li>{E(p)}</li>' for p in h.get('pros') or [])
     cons = ''.join(f'<li>{E(c)}</li>' for c in h.get('cons') or [])
@@ -38,7 +41,9 @@ def card(h):
     if url:
         txt = 'Visit official website' if h.get('website') else 'Check prices on Booking.com'
         btn = f'<a class="btn-gold" href="{E(url)}" target="_blank" rel="sponsored noopener">{txt}</a>'
-    return f'''<div class="stay-card" id="{h.get('_id') or slug(h['name'])}">
+    v = VIDEOS.get(h['name'])
+    if v: body += yt.player(v[0], v[1], 'Watch our review')
+    return f'''<div class="stay-card" id=""{h.get('_id') or slug(h['name'])}">
 <div class="stay-head"><h3>{E(h['name'])}</h3><span class="badge">{E(h['badge'])}</span></div>
 <p class="stay-meta">📍 {E(loc)} &nbsp;·&nbsp; <strong>{E(basis_label(h['basis']))}</strong></p>
 {body}{btn}</div>'''
@@ -47,6 +52,9 @@ def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
 
 def build(rs):
     cfg = json.load(open(os.path.join(ROOT, '_tools', 'regions', rs + '.json'), encoding='utf-8'))
+    VIDEOS.clear(); VIDEOS.update({k: tuple(v) for k, v in cfg.get('stay_videos', {}).items()})
+    fv = cfg.get('featured_video')
+    video_html = (f'<h2 id="video">Watch: {E(fv["heading"])}</h2>' + yt.player(fv['id'], fv['title'])) if fv else ''
     hs = [h for h in stays() if h['region'] in cfg['regions']]
     pin = cfg.get('pin', [])
     hs.sort(key=lambda h: (pin.index(h['name']) if h['name'] in pin else len(pin), rank(h), h['name']))
@@ -81,8 +89,9 @@ def build(rs):
            .replace('{{ANSWER}}', cfg['answer']).replace('{{QUICK}}', cfg['quick'])
            .replace('{{ROWS}}', rows).replace('{{AREAS}}', areas).replace('{{CARDS}}', '\n'.join(card(h) for h in hs))
            .replace('{{FOOD}}', cfg['food']).replace('{{TIPS}}', cfg['tips']).replace('{{FAQS}}', faqs)
-           .replace('{{RELATED}}', cfg['related']).replace('{{PLACE}}', E(cfg['place'])).replace('{{COUNT}}', str(len(hs)))
+           .replace('{{RELATED}}', cfg['related']).replace('{{VIDEO}}', video_html).replace('{{PLACE}}', E(cfg['place'])).replace('{{COUNT}}', str(len(hs)))
            .replace('{{LDJSON}}', '\n'.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)))
+    if 'yt-lite' in out.split('<body>', 1)[1]: out = yt.ensure_assets(out)
     open(os.path.join(ROOT, f'where-to-stay-{rs}.html'), 'w', encoding='utf-8').write(out)
     print('built', rs, len(hs), 'stays')
 

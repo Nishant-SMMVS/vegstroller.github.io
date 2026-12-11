@@ -1,11 +1,18 @@
 {
- "regions": ["Gujarat"],
+ "regions": [
+  "Gujarat"
+ ],
  "place": "Gujarat",
- "pin": ["Hotel BRG Budget Stay", "Taj Vivanta"],
+ "pin": [
+  "Hotel BRG Budget Stay",
+  "Taj Vivanta"
+ ],
  "title": "Where to Stay near Statue of Unity (Ekta Nagar) & Vadodara with Family (2027) | VegStroller",
  "h1": "Where to Stay near Statue of Unity (Ekta Nagar) & Vadodara with Family (2027)",
  "description": "Family hotels near the Statue of Unity in Ekta Nagar (Kevadia) and in Vadodara, with honest notes from our stays at Hotel BRG, a vegetarian hotel, and Taj Vivanta Vadodara.",
- "published": "2026-12-11", "updated": "2026-12-11", "updated_text": "Updated December 2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "updated_text": "Updated December 2026",
  "hero": "",
  "answer": "<p><strong>Short answer:</strong> near the <strong>Statue of Unity</strong>, we stayed at <a href=\"#hotel-brg-budget-stay\">Hotel BRG Budget Stay</a>: a clean, vegetarian 3-star hotel with big rooms, tasty food, a huge park and a small play area for kids, about 15–20 minutes from the statue. For a luxury stay closer in, Vivanta Ekta Nagar and The Fern Sardar Sarovar Resort are on our list.</p><p>In <strong>Vadodara</strong>, <a href=\"#taj-vivanta\">Taj Vivanta</a> is a central business hotel, 10–15 minutes from the railway station, with a pool and spa.</p>",
  "quick": "<ul><li><strong>Where we stayed:</strong> Hotel BRG Budget Stay (Ekta Nagar), Taj Vivanta (Vadodara)</li><li><strong>Vegetarian hotel:</strong> <a href=\"#hotel-brg-budget-stay\">Hotel BRG</a> (in-house vegetarian restaurant)</li><li><strong>Luxury on our list:</strong> Vivanta Ekta Nagar, The Fern Sardar Sarovar Resort, Ramada</li><li><strong>Getting around Ekta Nagar:</strong> autos on call from Hotel BRG's reception</li></ul>",
@@ -14,15 +21,41 @@
   "Taj Vivanta": "A central Vadodara base near the station"
  },
  "areas": [
-  {"name": "Ekta Nagar (Kevadia): for the Statue of Unity", "text": "Hotels here range from budget stays like Hotel BRG, 15–20 minutes from the statue, to luxury resorts like Vivanta Ekta Nagar and The Fern Sardar Sarovar Resort. One night is usually enough for the statue and nearby attractions."},
-  {"name": "Vadodara: the nearest big city", "text": "A good stop before or after Ekta Nagar. Taj Vivanta is central, with autos and cabs outside, and 10–15 minutes from the railway station."}
+  {
+   "name": "Ekta Nagar (Kevadia): for the Statue of Unity",
+   "text": "Hotels here range from budget stays like Hotel BRG, 15–20 minutes from the statue, to luxury resorts like Vivanta Ekta Nagar and The Fern Sardar Sarovar Resort. One night is usually enough for the statue and nearby attractions."
+  },
+  {
+   "name": "Vadodara: the nearest big city",
+   "text": "A good stop before or after Ekta Nagar. Taj Vivanta is central, with autos and cabs outside, and 10–15 minutes from the railway station."
+  }
  ],
  "food": "<ul><li><strong>Hotel BRG (Ekta Nagar):</strong> a vegetarian hotel with tasty food and a decent breakfast.</li><li><strong>Taj Vivanta (Vadodara):</strong> a decent breakfast buffet, and we ordered from Vadodara's famous food spots on Zomato.</li></ul><p>More in our <a href=\"veg-dining.html\">Veg Dining</a> guide.</p>",
  "tips": "<ul><li><strong>Book an auto through reception</strong> at Hotel BRG; they keep drivers' numbers.</li><li><strong>Don't pay extra for a view in Vadodara.</strong> At Taj Vivanta, rooms look out on neighbouring buildings.</li><li><strong>Store luggage</strong> at Hotel BRG if you check out before sightseeing.</li></ul>",
  "faqs": [
-  {"q": "Where should a family stay near the Statue of Unity?", "a": "We stayed at Hotel BRG Budget Stay in Ekta Nagar: a clean, vegetarian 3-star hotel with big rooms, tasty food and a park with a small children's play area, 15–20 minutes from the statue. Vivanta Ekta Nagar and The Fern Sardar Sarovar Resort are luxury options on our list."},
-  {"q": "Is there a vegetarian hotel near the Statue of Unity?", "a": "Yes. Hotel BRG Budget Stay is a vegetarian hotel with an in-house restaurant."},
-  {"q": "Where should we stay in Vadodara?", "a": "Taj Vivanta, a central business hotel 10–15 minutes from the railway station, with a pool and spa. It has few other amenities and the views are of buildings."}
+  {
+   "q": "Where should a family stay near the Statue of Unity?",
+   "a": "We stayed at Hotel BRG Budget Stay in Ekta Nagar: a clean, vegetarian 3-star hotel with big rooms, tasty food and a park with a small children's play area, 15–20 minutes from the statue. Vivanta Ekta Nagar and The Fern Sardar Sarovar Resort are luxury options on our list."
+  },
+  {
+   "q": "Is there a vegetarian hotel near the Statue of Unity?",
+   "a": "Yes. Hotel BRG Budget Stay is a vegetarian hotel with an in-house restaurant."
+  },
+  {
+   "q": "Where should we stay in Vadodara?",
+   "a": "Taj Vivanta, a central business hotel 10–15 minutes from the railway station, with a pool and spa. It has few other amenities and the views are of buildings."
+  }
  ],
- "related": "Browse all our family stays across India and abroad, or read our trip Blueprints."
+ "related": "Browse all our family stays across India and abroad, or read our trip Blueprints.",
+ "featured_video": {
+  "id": "rSjqVGFRZEk",
+  "title": "Statue of Unity: Which Ticket to Buy and How to Save",
+  "heading": "which Statue of Unity ticket to buy"
+ },
+ "stay_videos": {
+  "Hotel BRG Budget Stay": [
+   "1wrLUi-ANyg",
+   "Hotel BRG Budget Stay at Statue of Unity: Detailed Guide"
+  ]
+ }
 }

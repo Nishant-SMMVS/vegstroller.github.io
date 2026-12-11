@@ -38,7 +38,7 @@ def card(h):
     if url:
         txt = 'Visit official website' if h.get('website') else 'Check prices on Booking.com'
         btn = f'<a class="btn-gold" href="{E(url)}" target="_blank" rel="sponsored noopener">{txt}</a>'
-    return f'''<div class="stay-card" id="{slug(h['name'])}">
+    return f'''<div class="stay-card" id="{h.get('_id') or slug(h['name'])}">
 <div class="stay-head"><h3>{E(h['name'])}</h3><span class="badge">{E(h['badge'])}</span></div>
 <p class="stay-meta">📍 {E(loc)} &nbsp;·&nbsp; <strong>{E(basis_label(h['basis']))}</strong></p>
 {body}{btn}</div>'''
@@ -50,8 +50,12 @@ def build(rs):
     hs = [h for h in stays() if h['region'] in cfg['regions']]
     pin = cfg.get('pin', [])
     hs.sort(key=lambda h: (pin.index(h['name']) if h['name'] in pin else len(pin), rank(h), h['name']))
+    seen = {}
+    for h in hs:
+        b = slug(h['name']); seen[b] = seen.get(b, 0) + 1
+        h['_id'] = b if seen[b] == 1 else f"{b}-{seen[b]}"
     url = f"https://vegstroller.com/where-to-stay-{rs}.html"
-    rows = ''.join(f"<tr><td><a href='#{slug(h['name'])}'>{E(h['name'])}</a></td><td>{E(h.get('area') or h.get('city',''))}</td><td>{E(h['badge'])}</td><td>{E(cfg['best_for'].get(h['name'], '—'))}</td><td>{E(basis_label(h['basis']))}</td></tr>" for h in hs)
+    rows = ''.join(f"<tr><td><a href='#{h['_id']}'>{E(h['name'])}</a></td><td>{E(h.get('area') or h.get('city',''))}</td><td>{E(h['badge'])}</td><td>{E(cfg['best_for'].get(h['name'], '—'))}</td><td>{E(basis_label(h['basis']))}</td></tr>" for h in hs)
     areas = ''.join(f"<h3>{E(a['name'])}</h3><p>{a['text']}</p>" for a in cfg['areas'])
     faqs = ''.join(f"<h3>{E(q['q'])}</h3><p>{q['a']}</p>" for q in cfg['faqs'])
     strip = lambda t: re.sub(r'<[^>]+>', '', t)
@@ -62,7 +66,7 @@ def build(rs):
        "datePublished": cfg['published'], "dateModified": cfg['updated'], "mainEntityOfPage": url,
        **({"image": "https://vegstroller.com/" + cfg['hero']} if cfg.get('hero') else {})},
       {"@context": "https://schema.org", "@type": "ItemList", "name": cfg['h1'],
-       "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": h['name'], "url": url + '#' + slug(h['name'])} for i, h in enumerate(hs)]},
+       "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": h['name'], "url": url + '#' + h['_id']} for i, h in enumerate(hs)]},
       {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": strip(q['a'])}} for q in cfg['faqs']]},
       {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

@@ -3098,10 +3098,11 @@
         
         mainTitle.innerText = `Luxury Stays in ${regionName}`;
         document.getElementById('main-subtitle').style.display = "none";
-        const guides = { "daman": "where-to-stay-daman.html", "singapore": "where-to-stay-singapore.html", "jammu & kashmir": "where-to-stay-kashmir.html", "kerala": "where-to-stay-kerala.html", "goa": "where-to-stay-goa.html", "maharashtra": "where-to-stay-maharashtra.html", "thailand": "where-to-stay-thailand.html", "ladakh": "where-to-stay-ladakh.html" };
+        const guides = { "daman": "where-to-stay-daman.html", "singapore": "where-to-stay-singapore.html", "jammu & kashmir": "where-to-stay-kashmir.html", "kerala": "where-to-stay-kerala.html", "goa": "where-to-stay-goa.html", "maharashtra": "where-to-stay-maharashtra.html", "thailand": "where-to-stay-thailand.html", "ladakh": "where-to-stay-ladakh.html", "gujarat": "where-to-stay-gujarat.html", "france": "where-to-stay-europe.html", "switzerland": "where-to-stay-europe.html", "germany": "where-to-stay-europe.html", "austria": "where-to-stay-europe.html", "italy": "where-to-stay-europe.html" };
         const guideEl = document.getElementById('region-guide');
         const g = guides[regionName.toLowerCase()];
-        guideEl.innerHTML = g ? `📖 Read our full guide: <a href="${g}" style="color:#A8862A; font-weight:700;">Where to stay in ${regionName} with family</a>` : "";
+        const gName = g ? g.replace("where-to-stay-", "").replace(".html", "").replace(/^./, c => c.toUpperCase()) : "";
+        guideEl.innerHTML = g ? `📖 Read our full guide: <a href="${g}" style="color:#A8862A; font-weight:700;">Where to stay in ${gName} with family</a>` : "";
         guideEl.style.display = g ? "block" : "none";
 
         let regionHotels = hotels.filter(h => h.region.toLowerCase() === regionName.toLowerCase());
@@ -3225,6 +3226,11 @@
     })();
 </script>
 
+<style>.guide-index a{color:#A8862A;font-weight:700;text-decoration:none}</style>
+<section class="guide-index" style="max-width:1100px;margin:40px auto 60px;padding:0 20px;text-align:center;font-family:'Lato',sans-serif;">
+    <h2 style="font-family:'Cinzel',serif;font-weight:400;font-size:24px;margin-bottom:12px;">Where to stay with family: destination guides</h2>
+    <p style="font-size:15px;line-height:2;color:#2C2C2C;"><a href="where-to-stay-daman.html">Daman</a> &middot; <a href="where-to-stay-goa.html">Goa</a> &middot; <a href="where-to-stay-gujarat.html">Statue of Unity & Vadodara</a> &middot; <a href="where-to-stay-maharashtra.html">Maharashtra (near Pune & Mumbai)</a> &middot; <a href="where-to-stay-kerala.html">Kerala</a> &middot; <a href="where-to-stay-kashmir.html">Kashmir</a> &middot; <a href="where-to-stay-ladakh.html">Ladakh</a> &middot; <a href="where-to-stay-singapore.html">Singapore</a> &middot; <a href="where-to-stay-thailand.html">Thailand</a> &middot; <a href="where-to-stay-europe.html">Europe</a></p>
+</section>
 <footer class="vs-footer">
     <div class="vs-footer-brand">VegStroller</div>
     <p>Family travel notes from a vegetarian family in Pune. Not a travel agency.</p>

@@ -48,7 +48,8 @@ def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
 def build(rs):
     cfg = json.load(open(os.path.join(ROOT, '_tools', 'regions', rs + '.json'), encoding='utf-8'))
     hs = [h for h in stays() if h['region'] in cfg['regions']]
-    hs.sort(key=lambda h: (rank(h), h['name']))
+    pin = cfg.get('pin', [])
+    hs.sort(key=lambda h: (pin.index(h['name']) if h['name'] in pin else len(pin), rank(h), h['name']))
     url = f"https://vegstroller.com/where-to-stay-{rs}.html"
     rows = ''.join(f"<tr><td><a href='#{slug(h['name'])}'>{E(h['name'])}</a></td><td>{E(h.get('area') or h.get('city',''))}</td><td>{E(h['badge'])}</td><td>{E(cfg['best_for'].get(h['name'], '—'))}</td><td>{E(basis_label(h['basis']))}</td></tr>" for h in hs)
     areas = ''.join(f"<h3>{E(a['name'])}</h3><p>{a['text']}</p>" for a in cfg['areas'])

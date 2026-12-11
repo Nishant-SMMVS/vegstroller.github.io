@@ -321,6 +321,7 @@
 <div class="page-header">
     <h1 id="main-title">Where We've Stayed</h1>
     <p id="main-subtitle">Hotels we've stayed at or shortlisted for our own family trips. Choose a destination to begin.</p>
+    <p id="region-guide" style="display:none; margin-top:10px; font-size:15px;"></p>
 </div>
 
 <!-- Breadcrumbs -->
@@ -3044,7 +3045,7 @@
         noResultsMsg.style.display = "none";
         breadcrumbs.style.display = "none";
         mainTitle.innerText = "Where We've Stayed";
-        document.getElementById('main-subtitle').style.display = "block";
+        document.getElementById('main-subtitle').style.display = "block"; document.getElementById('region-guide').style.display = "none";
         
         let html = "";
         zones.forEach(zone => {
@@ -3071,7 +3072,7 @@
         document.getElementById('crumb-region').style.display = "none";
         
         mainTitle.innerText = `Destinations in ${zoneName}`;
-        document.getElementById('main-subtitle').style.display = "block";
+        document.getElementById('main-subtitle').style.display = "block"; document.getElementById('region-guide').style.display = "none";
 
         let filteredRegions = regions.filter(r => r.zone === zoneName);
         let html = "";
@@ -3097,6 +3098,11 @@
         
         mainTitle.innerText = `Luxury Stays in ${regionName}`;
         document.getElementById('main-subtitle').style.display = "none";
+        const guides = { "daman": "where-to-stay-daman.html" };
+        const guideEl = document.getElementById('region-guide');
+        const g = guides[regionName.toLowerCase()];
+        guideEl.innerHTML = g ? `📖 Read our full guide: <a href="${g}" style="color:#A8862A; font-weight:700;">Where to stay in ${regionName} with family</a>` : "";
+        guideEl.style.display = g ? "block" : "none";
 
         let regionHotels = hotels.filter(h => h.region.toLowerCase() === regionName.toLowerCase());
         let cities = [...new Set(regionHotels.map(h => h.city))].sort();

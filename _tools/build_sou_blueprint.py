@@ -42,6 +42,13 @@ crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemLi
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vegstroller.com/"},
     {"@type": "ListItem", "position": 2, "name": "Blueprints", "item": "https://vegstroller.com/blueprints.html"},
     {"@type": "ListItem", "position": 3, "name": TITLE, "item": URL}]}
+video_ld = {"@context": "https://schema.org", "@type": "VideoObject",
+    "name": "Statue of Unity - Which Ticket To Buy | How To Save 880 in SOU",
+    "description": "Which Statue of Unity ticket a family should buy, and how skipping Express Entry saves up to ₹880 per person.",
+    "thumbnailUrl": ["https://i.ytimg.com/vi/rSjqVGFRZEk/hqdefault.jpg"],
+    "uploadDate": "2023-11-04",
+    "embedUrl": "https://www.youtube.com/embed/rSjqVGFRZEk",
+    "contentUrl": "https://www.youtube.com/watch?v=rSjqVGFRZEk"}
 faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
 
@@ -58,7 +65,7 @@ head = (head_top + '\n'
         f'<meta property="og:url" content="{URL}">\n'
         '<meta property="og:type" content="article">\n'
         '<meta property="og:image" content="https://vegstroller.com/images/blueprints/statue-of-unity-from-below.jpg">\n'
-        + ld(article_ld) + '\n' + ld(crumb_ld) + '\n' + ld(faq_ld) + '\n')
+        + ld(article_ld) + '\n' + ld(crumb_ld) + '\n' + ld(faq_ld) + '\n' + ld(video_ld) + '\n')
 
 S = 'target="_blank" rel="sponsored noopener"'
 N = 'target="_blank" rel="noopener"'
@@ -71,7 +78,7 @@ body = f'''
 <p style="font-size:13px;color:#7A7A7A;"><em>Some links are affiliate links; booking through them costs you nothing extra.</em></p>
 
 <div class="callout-box">
-<p><strong>Short answer:</strong> buy the basic <strong>₹150 entry ticket</strong> (₹90 for children aged 3 to 15) on the official site, <a href="https://www.soutickets.in" {N}>soutickets.in</a>. It takes you right up to the feet of the statue. Skip the viewing gallery: the view is through a mesh on one side only, and the queue is long. If you still want to go up, upgrade at the venue, and pick Express Entry only if the line is very long. That's how we did it, and it saves up to ₹880 per person.</p>
+<p><strong>Short answer:</strong> buy the basic <strong>₹150 entry ticket</strong> (₹90 for children aged 3 to 15) on the official site, <a href="https://www.soutickets.in" {N}>soutickets.in</a>. It takes you right up to the feet of the statue. Skip the viewing gallery: the view is through a mesh on one side only, and the queue is long. If you still want to go up, upgrade at the venue, and pick Express Entry only if the line is very long. That's how we did it on our family trip in September 2023, and it saves up to ₹880 per person. Prices and timings below were last checked in December 2026.</p>
 </div>
 
 <h2 id="at-a-glance">At a glance</h2>

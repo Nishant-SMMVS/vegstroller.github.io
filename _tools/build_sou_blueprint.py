@@ -37,7 +37,7 @@ article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": 
               "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
               "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
               "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": URL,
-              "image": "https://i.ytimg.com/vi/rSjqVGFRZEk/hqdefault.jpg"}
+              "image": "https://vegstroller.com/images/blueprints/statue-of-unity-from-below.jpg"}
 crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vegstroller.com/"},
     {"@type": "ListItem", "position": 2, "name": "Blueprints", "item": "https://vegstroller.com/blueprints.html"},
@@ -57,7 +57,7 @@ head = (head_top + '\n'
         f'<meta property="og:description" content="{E(DESC)}">\n'
         f'<meta property="og:url" content="{URL}">\n'
         '<meta property="og:type" content="article">\n'
-        '<meta property="og:image" content="https://i.ytimg.com/vi/rSjqVGFRZEk/hqdefault.jpg">\n'
+        '<meta property="og:image" content="https://vegstroller.com/images/blueprints/statue-of-unity-from-below.jpg">\n'
         + ld(article_ld) + '\n' + ld(crumb_ld) + '\n' + ld(faq_ld) + '\n')
 
 S = 'target="_blank" rel="sponsored noopener"'
@@ -88,6 +88,11 @@ body = f'''
 
 <h2 id="video">Watch: which Statue of Unity ticket to buy</h2>
 {yt.player("rSjqVGFRZEk", "Statue of Unity: Which Ticket to Buy and How to Save ₹880")}
+
+<figure style="margin:30px auto;max-width:420px;text-align:center;">
+<img src="images/blueprints/statue-of-unity-from-below.jpg" width="900" height="1200" loading="lazy" style="width:100%;height:auto;display:block;" alt="The Statue of Unity seen from the base, with the garden beside the steps up to the statue's feet, Ekta Nagar, Gujarat">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">The basic ₹150 ticket gets you this close: right up to the statue's feet.</figcaption>
+</figure>
 
 <h2 id="which-ticket">Which Statue of Unity ticket should a family buy?</h2>
 <p>We bought the basic ₹150 ticket, and we recommend it to most families. It covers the statue campus and lets you walk up to the statue's feet.</p>

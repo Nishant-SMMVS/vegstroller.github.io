@@ -158,6 +158,11 @@ body = f'''
 <p>👉 <strong>Full stay guide:</strong> <em>read <a href="where-to-stay-gujarat.html"><strong>Where to Stay near Statue of Unity &amp; Vadodara with Family</strong></a>, including Taj Vivanta in Vadodara, where we also stayed.</em></p>
 </div>
 
+<figure style="margin:30px auto;max-width:420px;text-align:center;">
+<img src="images/blueprints/statue-of-unity-family.jpg" width="900" height="1200" loading="lazy" style="width:100%;height:auto;display:block;" alt="Our family of four at the base of the Statue of Unity in September 2023, on the basic ₹150 ticket">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">Our family at the statue's base, September 2023.</figcaption>
+</figure>
+
 <h2 id="tips">Our family's tips</h2>
 <ul>
 <li><strong>Don't plan a Monday visit:</strong> the statue is closed.</li>

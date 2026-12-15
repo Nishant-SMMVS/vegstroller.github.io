@@ -30,7 +30,7 @@ faqs = [
     ("Is the Statue of Unity open on Monday?",
      "No. The statue is closed on Mondays for maintenance and is open 8 am to 6 pm, Tuesday to Sunday. Check soutickets.in before you go."),
     ("How many days are enough for the Statue of Unity with kids?",
-     "Two days is comfortable. It gives you time for the statue, the parks, the Jungle Safari, the Dinosaur Trail and the evening laser show without rushing."),
+     "Two days is comfortable. It gives you time for the statue, the parks, the Jungle Safari, the Dinosaur Trail, the Riverfront, the Sardar Sarovar Dam and both evening shows without rushing."),
     ("Is there a vegetarian hotel near the Statue of Unity?",
      "Yes. We stayed at Hotel BRG Budget Stay, a clean vegetarian 3-star hotel with an in-house restaurant, about 15 to 20 minutes from the statue."),
 ]
@@ -150,7 +150,10 @@ body = f'''
 <li>Jungle Safari</li>
 <li>Glow Garden</li>
 <li>Dinosaur Trail</li>
-<li>The laser and projection show in the evening</li>
+<li>Butterfly Garden</li>
+<li>The Riverfront, where you can go cycling</li>
+<li>Sardar Sarovar Dam, with its own light and sound show in the evening (we suggest day 2)</li>
+<li>The laser and projection show at the statue in the evening</li>
 <li>Optional: the river cruise and the Narmada Ghat aarti</li>
 </ul>
 <p>For our hour-by-hour plan, watch our <a href="https://www.instagram.com/reel/DdMKbO5vAPJ/" {N}>48 hours in Ekta Nagar Reel</a> and the <a href="https://youtu.be/DMy4bSIaSHc" {N}>1-day and 2-day itinerary video</a>.</p>

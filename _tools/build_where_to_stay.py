@@ -39,11 +39,11 @@ def card(h):
     url = link(h)
     btn = ''
     if url:
-        txt = 'Visit official website' if h.get('website') else 'Check prices on Booking.com'
+        txt = 'Visit official website' if h.get('website') else ('Check prices on Agoda' if 'agoda' in url else 'Check prices on Booking.com')
         btn = f'<a class="btn-gold" href="{E(url)}" target="_blank" rel="sponsored noopener">{txt}</a>'
     v = VIDEOS.get(h['name'])
     if v: body += yt.player(v[0], v[1], 'Watch our review')
-    return f'''<div class="stay-card" id=""{h.get('_id') or slug(h['name'])}">
+    return f'''<div class="stay-card" id="{h.get('_id') or slug(h['name'])}">
 <div class="stay-head"><h3>{E(h['name'])}</h3><span class="badge">{E(h['badge'])}</span></div>
 <p class="stay-meta">📍 {E(loc)} &nbsp;·&nbsp; <strong>{E(basis_label(h['basis']))}</strong></p>
 {body}{btn}</div>'''

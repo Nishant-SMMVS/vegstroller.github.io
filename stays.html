@@ -3253,7 +3253,7 @@
                             </div>` : ''}
                         </div>` : `<p class="on-list-note">On our list for a future trip. We haven't stayed here yet, so no notes so far.</p>`}
 
-                        ${hotel.website ? `<a href="${hotel.website}" class="btn-agoda" target="_blank" rel="noopener">Visit Official Website</a>` : hotel.bookingLink ? `<a href="${hotel.bookingLink}" class="btn-agoda" target="_blank" rel="sponsored noopener">Check Prices on Booking.com</a>` : `<a href="${hotel.agodaLink}" class="btn-agoda" target="_blank">Check Prices on Agoda</a>`}
+                        ${hotel.website ? `<a href="${hotel.website}" class="btn-agoda" target="_blank" rel="noopener">Visit Official Website</a>` : hotel.bookingLink ? `<a href="${hotel.bookingLink}" class="btn-agoda" target="_blank" rel="sponsored noopener">Check Prices on ${hotel.bookingLink.includes('agoda') ? 'Agoda' : 'Booking.com'}</a>` : `<a href="${hotel.agodaLink}" class="btn-agoda" target="_blank">Check Prices on Agoda</a>`}
                     </div>
                 </div>
             `;

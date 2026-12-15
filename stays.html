@@ -3101,6 +3101,7 @@
         tileGrid.innerHTML = html;
     }
 
+    const GUIDES = { "daman": "where-to-stay-daman.html", "singapore": "where-to-stay-singapore.html", "jammu & kashmir": "where-to-stay-kashmir.html", "kerala": "where-to-stay-kerala.html", "goa": "where-to-stay-goa.html", "maharashtra": "where-to-stay-maharashtra.html", "thailand": "where-to-stay-thailand.html", "ladakh": "where-to-stay-ladakh.html", "gujarat": "where-to-stay-gujarat.html", "france": "where-to-stay-europe.html", "switzerland": "where-to-stay-europe.html", "germany": "where-to-stay-europe.html", "austria": "where-to-stay-europe.html", "italy": "where-to-stay-europe.html" };
     function loadRegions(zoneName) {
         currentZone = zoneName;
         tileGrid.style.display = "grid";
@@ -3122,7 +3123,12 @@
         let filteredRegions = regions.filter(r => r.zone === zoneName);
         let html = "";
         filteredRegions.forEach(region => {
-            html += `<div class="nav-tile" style="background-image: url('${region.image}')" onclick="loadHotels('${region.name}')">
+            const g = GUIDES[region.name.toLowerCase()];
+            html += g
+                ? `<a class="nav-tile" href="${g}" style="background-image: url('${region.image}')">
+                        <h2>${region.name}</h2>
+                     </a>`
+                : `<div class="nav-tile" style="background-image: url('${region.image}')" onclick="loadHotels('${region.name}')">
                         <h2>${region.name}</h2>
                      </div>`;
         });
@@ -3143,7 +3149,7 @@
         
         mainTitle.innerText = `Luxury Stays in ${regionName}`;
         document.getElementById('main-subtitle').style.display = "none";
-        const guides = { "daman": "where-to-stay-daman.html", "singapore": "where-to-stay-singapore.html", "jammu & kashmir": "where-to-stay-kashmir.html", "kerala": "where-to-stay-kerala.html", "goa": "where-to-stay-goa.html", "maharashtra": "where-to-stay-maharashtra.html", "thailand": "where-to-stay-thailand.html", "ladakh": "where-to-stay-ladakh.html", "gujarat": "where-to-stay-gujarat.html", "france": "where-to-stay-europe.html", "switzerland": "where-to-stay-europe.html", "germany": "where-to-stay-europe.html", "austria": "where-to-stay-europe.html", "italy": "where-to-stay-europe.html" };
+        const guides = GUIDES;
         const guideEl = document.getElementById('region-guide');
         const g = guides[regionName.toLowerCase()];
         const gName = g ? g.replace("where-to-stay-", "").replace(".html", "").replace(/^./, c => c.toUpperCase()) : "";
@@ -3271,7 +3277,7 @@
     })();
 </script>
 
-<style>.guide-index a{color:#A8862A;font-weight:700;text-decoration:none}</style>
+<style>a.nav-tile{display:flex;text-decoration:none;color:inherit}.guide-index a{color:#A8862A;font-weight:700;text-decoration:none}</style>
 <section class="guide-index" style="max-width:1100px;margin:40px auto 60px;padding:0 20px;text-align:center;font-family:'Lato',sans-serif;">
     <h2 style="font-family:'Cinzel',serif;font-weight:400;font-size:24px;margin-bottom:12px;">Where to stay with family: destination guides</h2>
     <p style="font-size:15px;line-height:2;color:#2C2C2C;"><a href="where-to-stay-daman.html">Daman</a> &middot; <a href="where-to-stay-goa.html">Goa</a> &middot; <a href="where-to-stay-gujarat.html">Statue of Unity & Vadodara</a> &middot; <a href="where-to-stay-maharashtra.html">Maharashtra (near Pune & Mumbai)</a> &middot; <a href="where-to-stay-kerala.html">Kerala</a> &middot; <a href="where-to-stay-kashmir.html">Kashmir</a> &middot; <a href="where-to-stay-ladakh.html">Ladakh</a> &middot; <a href="where-to-stay-singapore.html">Singapore</a> &middot; <a href="where-to-stay-thailand.html">Thailand</a> &middot; <a href="where-to-stay-europe.html">Europe</a></p>

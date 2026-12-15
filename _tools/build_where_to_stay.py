@@ -96,4 +96,10 @@ def build(rs):
     print('built', rs, len(hs), 'stays')
 
 if __name__ == '__main__':
-    for r in sys.argv[1:]: build(r)
+    # Since Dec 2026 the live pages use the v2 (tiles) layout; pass --v1 for the old layout.
+    args = [a for a in sys.argv[1:] if a != '--v1']
+    if '--v1' in sys.argv:
+        for r in args: build(r)
+    else:
+        import build_where_to_stay_v2 as v2
+        for r in args: v2.build(r)

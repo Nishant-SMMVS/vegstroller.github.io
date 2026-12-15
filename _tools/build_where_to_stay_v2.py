@@ -68,7 +68,15 @@ def build(rs, out=None):
             if a['name'].lower().startswith(city.lower().split(' ')[0]): return a
         return None
     pills = ''.join(f'<a class="city-pill" href="#in-{slug(c)}">{E(c)}</a>' for c in cities) if len(cities) > 1 else ''
+    used = set()
+    for c in cities:
+        a = area_for(c)
+        if a: used.add(a['name'])
+    loose = [a for a in areas if a['name'] not in used]
     sections = ''
+    if loose:
+        sections += ('<section class="prose-block" id="areas"><h2>Which area should families stay in?</h2>'
+                     + ''.join(f'<h3>{E(a["name"])}</h3><p>{a["text"]}</p>' for a in loose) + '</section>')
     for c in cities:
         ch = [h for h in hs if h['city'] == c]
         full = [h for h in ch if (h.get('pros') or h.get('cons'))]
@@ -86,6 +94,12 @@ def build(rs, out=None):
     if cfg.get('food'): food_tips += f'<h3>Pure-veg food near your stay</h3>{cfg["food"]}'
     if cfg.get('tips'): food_tips += f'<h3>Our family\'s tips</h3>{cfg["tips"]}'
     if food_tips: food_tips = f'<section class="prose-block" id="food-tips"><h2>Veg food and our tips</h2>{food_tips}</section>'
+    rel, seen_l = [], set()
+    for src in (cfg.get('quick', ''), cfg.get('answer', ''), cfg.get('food', ''), cfg.get('tips', ''), cfg.get('related', '')):
+        for href, txt in re.findall(r'<a href="([^"#][^"]*)"[^>]*>(.*?)</a>', src):
+            if href.startswith('http') or href in seen_l or href in ('veg-dining.html', 'stays.html', 'blueprints.html'): continue
+            seen_l.add(href); rel.append(f'<li><a href="{href}">{txt[:1].upper() + txt[1:]}</a></li>')
+    if rel: food_tips += f'<section class="prose-block" id="plan"><h2>Plan the trip</h2><ul>{"".join(rel)}</ul></section>'
     faqs = ''.join(f'<details class="faq"><summary>{E(q["q"])}</summary><p>{q["a"]}</p></details>' for q in cfg['faqs'])
     strip = lambda t: re.sub(r'<[^>]+>', '', t)
     url = f"https://vegstroller.com/where-to-stay-{rs}.html"

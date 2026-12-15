@@ -445,6 +445,9 @@
     .vs-footer-small { font-size: 11px !important; color: #6f6f6f; }
     @media (max-width: 600px) { .vs-footer { padding-bottom: 84px; } }
 </style>
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" id="scrollTopBtn" title="Go to top" aria-label="Go to top">&#8593;</button>
+<style>#scrollTopBtn{display:none;position:fixed;bottom:30px;right:30px;z-index:99;font-size:24px;border:none;outline:none;background-color:#121212;color:#fff;cursor:pointer;width:50px;height:50px;border-radius:50%;box-shadow:0 4px 12px rgba(0,0,0,.3);line-height:0;padding-bottom:4px}#scrollTopBtn:hover{background-color:#D4AF37;color:#121212}</style>
+<script>window.addEventListener('scroll',function(){document.getElementById('scrollTopBtn').style.display=(document.documentElement.scrollTop>300||document.body.scrollTop>300)?'block':'none';});</script>
 <style id="yt-lite-css">.yt-lite{position:relative;aspect-ratio:16/9;max-width:100%;background:#000;cursor:pointer;margin:16px 0;overflow:hidden}.yt-lite img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}.yt-lite button{position:absolute;inset:0;margin:auto;width:68px;height:48px;border:0;border-radius:12px;background:#c4302b;color:#fff;font-size:22px;cursor:pointer}.yt-lite .yt-cap{position:absolute;left:0;right:0;bottom:0;padding:8px 12px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}.yt-lite iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
 <script id="yt-lite-js">document.addEventListener('click',function(e){var d=e.target.closest('.yt-lite');if(!d||d.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+d.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=d.dataset.title;d.innerHTML='';d.appendChild(f);});</script>
 </body>

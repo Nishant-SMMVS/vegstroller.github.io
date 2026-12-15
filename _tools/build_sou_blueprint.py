@@ -23,6 +23,8 @@ faqs = [
      "Children under 3 go free. Children aged 3 to 15 pay ₹90 for the entry ticket and ₹230 for the viewing gallery. Express Entry costs the same as for an adult (₹1,030). Prices as of December 2026."),
     ("Is Express Entry worth it?",
      "Only on a crowded day. If the viewing-gallery queue is very long and you still want to go up, upgrade to Express Entry (₹1,030) at the venue."),
+    ("Is the Statue of Unity laser show free?",
+     "Yes. The laser show is free with any Statue of Unity ticket, even the ₹150 entry ticket. But you must add laser show tickets to your cart while booking: choose the venue (SOU campus or Helipad) and add one for each person. Without them, you won't be let into the show."),
     ("What is the official website to book Statue of Unity tickets?",
      "soutickets.in, run by the Sardar Vallabhbhai Patel Rashtriya Ekta Trust. You can also buy tickets on site."),
     ("Is the Statue of Unity open on Monday?",
@@ -72,7 +74,7 @@ N = 'target="_blank" rel="noopener"'
 faq_html = '\n'.join(f'<h3>{E(q)}</h3>\n<p>{E(a).replace("soutickets.in", f"<a href=\"https://www.soutickets.in\" {N}>soutickets.in</a>")}</p>' for q, a in faqs)
 
 body = f'''
-    <div class="meta-info">By Nishant Gupta &bull; Updated December 2026 &bull; 4 min read</div>
+    <div class="meta-info">By Nishant Gupta &bull; Updated December 2026 &bull; 5 min read</div>
     <h1 class="article-title">{E(TITLE)}</h1>
     <div class="article-content">
 <p style="font-size:13px;color:#7A7A7A;"><em>Some links are affiliate links; booking through them costs you nothing extra.</em></p>
@@ -87,7 +89,7 @@ body = f'''
 <tr><td><strong>Book on</strong></td><td><a href="https://www.soutickets.in" {N}>soutickets.in</a> (official), or at the counters on site</td></tr>
 <tr><td><strong>Our pick</strong></td><td>₹150 entry ticket; decide on upgrades at the venue</td></tr>
 <tr><td><strong>Open</strong></td><td>8 am to 6 pm, Tuesday to Sunday; closed on Mondays</td></tr>
-<tr><td><strong>Evening show</strong></td><td>Laser light and sound show from 7:30 pm, except Mondays; we watched it from the Helipad</td></tr>
+<tr><td><strong>Evening show</strong></td><td>Laser show: free with any ticket, but add it to your cart when booking. From 7:30 pm, except Mondays; we watched it from the Helipad</td></tr>
 <tr><td><strong>How long</strong></td><td>2 days is comfortable with kids</td></tr>
 <tr><td><strong>Where we stayed</strong></td><td>Hotel BRG Budget Stay, a vegetarian hotel 15 to 20 minutes away</td></tr>
 </tbody>
@@ -124,10 +126,19 @@ body = f'''
 <p>Book the ₹150 ticket online. After you've seen the statue, if you still want to go up, upgrade your ticket at the venue. Look at the crowd first: if the viewing-gallery line is short, the normal gallery ticket is enough. If it's too crowded and the line is very long, Express Entry is worth it. Skipping Express Entry is where the ₹880 saving comes from (₹1,030 minus ₹150).</p>
 
 <h2 id="booking">How do you book Statue of Unity tickets online?</h2>
-<p>Book only on <a href="https://www.soutickets.in" {N}>soutickets.in</a>, the official site run by the Sardar Vallabhbhai Patel Rashtriya Ekta Trust. Several private sites also sell tickets and show up high on Google. We walk through the booking steps in our <a href="https://youtu.be/W1l0HN_5-Rs" {N}>online ticket booking video</a>.</p>
+<p>Book only on <a href="https://www.soutickets.in" {N}>soutickets.in</a>, the official site run by the Sardar Vallabhbhai Patel Rashtriya Ekta Trust. Several private sites also sell tickets and show up high on Google.</p>
+<ol>
+<li>Add your Statue of Unity tickets to the cart (the ₹150 entry ticket is enough).</li>
+<li>Go to the laser show, select the venue (SOU campus or Helipad) and add a laser show ticket for every person. It's free.</li>
+<li>Check that both are in your cart, then pay.</li>
+</ol>
+<div class="callout-box">
+<p><strong>Don't skip step 2.</strong> The laser show comes free with your ticket, but only if it's in your cart when you pay. Without it, you won't be let into the show.</p>
+</div>
+<p>We walk through the booking steps in our <a href="https://youtu.be/W1l0HN_5-Rs" {N}>online ticket booking video</a>.</p>
 
 <h2 id="laser-show">Is the laser show worth it with kids?</h2>
-<p>Yes. We didn't get a slot for the show on the statue campus, so we watched the projection show from the Helipad ground. It was good and well worth watching: a once-in-a-lifetime experience that the kids and everyone else enjoyed. Book your show slot early. We compare the two venues in our <a href="https://youtu.be/Kb8-bC7hasM" {N}>campus vs Helipad video</a>.</p>
+<p>Yes, and it's free with your Statue of Unity ticket (see the booking steps above). We didn't get a slot for the show on the statue campus, so we watched the projection show from the Helipad ground. It was good and well worth watching: a once-in-a-lifetime experience that the kids and everyone else enjoyed. Add it to your cart early, as slots fill up. We compare the two venues in our <a href="https://youtu.be/Kb8-bC7hasM" {N}>campus vs Helipad video</a>.</p>
 
 <h2 id="itinerary">How many days do you need, and what can kids do?</h2>
 <p>We did a 2-day trip, and that's a comfortable pace with kids. Here's what you can fit in:</p>
@@ -166,7 +177,7 @@ body = f'''
 <h2 id="tips">Our family's tips</h2>
 <ul>
 <li><strong>Don't plan a Monday visit:</strong> the statue is closed.</li>
-<li><strong>Book the laser show early:</strong> we missed out on the campus slot.</li>
+<li><strong>Add the free laser show to your cart</strong> when you book, and do it early: we missed out on the campus slot.</li>
 <li><strong>Store your bags at Hotel BRG</strong> if you check out before sightseeing.</li>
 <li><strong>Ask BRG's reception for an auto:</strong> they keep drivers' numbers.</li>
 <li>More in our <a href="https://youtu.be/87NgM_CRD-o" {N}>10 important tips video</a>.</li>

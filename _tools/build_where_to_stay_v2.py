@@ -90,7 +90,7 @@ def build(rs, out=None):
     strip = lambda t: re.sub(r'<[^>]+>', '', t)
     url = f"https://vegstroller.com/where-to-stay-{rs}.html"
     ld = [
-      {"@context": "https://schema.org", "@type": "Article", "headline": cfg['h1'], "description": cfg['description'],
+      {"@context": "https://schema.org", "@type": "Article", "headline": cfg.get('page_h1') or cfg['h1'], "description": cfg['description'],
        "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
        "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
        "datePublished": cfg['published'], "dateModified": cfg['updated'], "mainEntityOfPage": url},
@@ -105,7 +105,8 @@ def build(rs, out=None):
     ldjson = '\n'.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     tpl = open(os.path.join(ROOT, '_tools', 'where_to_stay_v2_template.html'), encoding='utf-8').read()
     page = (tpl.replace('{{TITLE}}', E(cfg['title'])).replace('{{DESCRIPTION}}', E(cfg['description']))
-            .replace('{{CANONICAL}}', url).replace('{{LDJSON}}', ldjson).replace('{{H1}}', E(cfg['h1']))
+            .replace('{{CANONICAL}}', url).replace('{{LDJSON}}', ldjson).replace('{{H1}}', E(cfg.get('page_h1') or cfg['h1']))
+            .replace('{{SCOPE}}', f'<p class="wts-scope">{cfg["scope_line"]}</p>' if cfg.get('scope_line') else '')
             .replace('{{PLACE}}', E(cfg['place'])).replace('{{UPDATED_TEXT}}', cfg['updated_text'])
             .replace('{{ANSWER}}', cfg['answer']).replace('{{PILLS}}', pills).replace('{{SECTIONS}}', sections)
             .replace('{{FOODTIPS}}', food_tips).replace('{{FAQS}}', faqs).replace('{{COUNT}}', str(len(hs))))

@@ -77,6 +77,7 @@ def build(rs, out=None):
     if loose:
         sections += ('<section class="prose-block" id="areas"><h2>Which area should families stay in?</h2>'
                      + ''.join(f'<h3>{E(a["name"])}</h3><p>{a["text"]}</p>' for a in loose) + '</section>')
+    sections += '<div id="stays">'
     for c in cities:
         ch = [h for h in hs if h['city'] == c]
         full = [h for h in ch if (h.get('pros') or h.get('cons'))]
@@ -90,9 +91,19 @@ def build(rs, out=None):
             sections += (f'<h3 class="also-title">{"Also on our list" if full else "On our list"} in {E(c)}</h3>'
                          f'<p class="also-sub">Not reviewed by us yet.</p><ul class="also-list">' + ''.join(row(h) for h in rest) + '</ul>')
         sections += '</section>'
+    sections += '</div>'
+    toc = []
+    if loose: toc.append(('Which area', 'areas'))
+    toc.append(('Where to stay', 'stays'))
+    if cfg.get('food'): toc.append(('Veg food', 'veg-food'))
+    if cfg.get('tips'): toc.append(('Tips', 'tips'))
+    toc.append(('FAQs', 'faq'))
+    toc_html = ('<nav class="wts-toc" aria-label="On this page"><span class="nav-lbl">On this page</span><div class="toc-links">'
+                + ''.join(f'<a href="#{i}">{t}</a>' for t, i in toc) + '</div></nav>')
+    pills_html = (f'<nav class="wts-pills" aria-label="Stays by city"><span class="nav-lbl">Stays by city</span><div class="pill-row">{pills}</div></nav>' if pills else '')
     food_tips = ''
-    if cfg.get('food'): food_tips += f'<h3>Pure-veg food near your stay</h3>{cfg["food"]}'
-    if cfg.get('tips'): food_tips += f'<h3>Our family\'s tips</h3>{cfg["tips"]}'
+    if cfg.get('food'): food_tips += f'<h3 id="veg-food">Pure-veg food near your stay</h3>{cfg["food"]}'
+    if cfg.get('tips'): food_tips += f'<h3 id="tips">Our family\'s tips</h3>{cfg["tips"]}'
     if food_tips: food_tips = f'<section class="prose-block" id="food-tips"><h2>Veg food and our tips</h2>{food_tips}</section>'
     rel, seen_l = [], set()
     for src in (cfg.get('quick', ''), cfg.get('answer', ''), cfg.get('food', ''), cfg.get('tips', ''), cfg.get('related', '')):
@@ -122,7 +133,7 @@ def build(rs, out=None):
             .replace('{{CANONICAL}}', url).replace('{{LDJSON}}', ldjson).replace('{{H1}}', E(cfg.get('page_h1') or cfg['h1']))
             .replace('{{SCOPE}}', f'<p class="wts-scope">{cfg["scope_line"]}</p>' if cfg.get('scope_line') else '')
             .replace('{{PLACE}}', E(cfg['place'])).replace('{{UPDATED_TEXT}}', cfg['updated_text'])
-            .replace('{{ANSWER}}', cfg['answer']).replace('{{PILLS}}', pills).replace('{{SECTIONS}}', sections)
+            .replace('{{ANSWER}}', cfg['answer']).replace('{{PILLS}}', toc_html + pills_html).replace('{{SECTIONS}}', sections)
             .replace('{{FOODTIPS}}', food_tips).replace('{{FAQS}}', faqs).replace('{{COUNT}}', str(len(hs))))
     if 'yt-lite' in page.split('<body>', 1)[1]: page = yt.ensure_assets(page)
     out = out or os.path.join(ROOT, f'where-to-stay-{rs}.html')

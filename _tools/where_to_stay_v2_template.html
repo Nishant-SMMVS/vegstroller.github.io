@@ -302,7 +302,13 @@
     .answer-box { max-width: 820px; margin: 24px auto; background: #F9F6EE; border-left: 4px solid var(--gold); padding: 18px 24px; font-size: 16px; line-height: 1.7; text-align: left; box-sizing: border-box; }
     .answer-box p { margin: 0 0 10px; } .answer-box p:last-child { margin: 0; }
     .answer-box a, .prose-block a, .faq a, .area-note a { color: #A8862A; font-weight: 700; }
-    .wts-pills { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 10px 0 20px; }
+    .wts-toc, .wts-pills { max-width: 820px; margin: 18px auto 0; text-align: center; }
+    .nav-lbl { display: block; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); margin-bottom: 8px; }
+    .toc-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; padding-bottom: 16px; border-bottom: 1px solid var(--border-color); }
+    .toc-links a { color: var(--charcoal); font-weight: 700; font-size: 14px; text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+    .toc-links a:hover { color: #A8862A; }
+    .pill-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
+    #stays, #veg-food, #tips, #areas, #faq { scroll-margin-top: 20px; }
     .wts-pills .city-pill { text-decoration: none; color: inherit; }
     .city-block { margin-top: 40px; scroll-margin-top: 20px; }
     .city-block h2, .prose-block h2, .faq-block h2 { font-size: 26px; border-bottom: 2px solid var(--gold); display: inline-block; padding-bottom: 6px; margin-bottom: 12px; }
@@ -363,7 +369,7 @@
     <p class="wts-disc">Some links are affiliate links; booking through them costs you nothing extra.</p>
 </div>
 <div class="answer-box">{{ANSWER}}</div>
-<nav class="wts-pills" aria-label="Jump to a city">{{PILLS}}</nav>
+{{PILLS}}
 {{SECTIONS}}
 {{FOODTIPS}}
 <section class="faq-block" id="faq"><h2>Frequently asked questions</h2>{{FAQS}}</section>

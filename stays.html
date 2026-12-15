@@ -3088,6 +3088,7 @@
     const mainTitle = document.getElementById('main-title');
 
     function loadZones() {
+        { const gi = document.querySelector('.guide-index'); if (gi) gi.style.display = 'block'; }
         tileGrid.style.display = "grid";
         hotelGrid.style.display = "none";
         controlsBar.style.display = "none";
@@ -3107,6 +3108,7 @@
 
     const GUIDES = { "daman": "where-to-stay-daman.html", "singapore": "where-to-stay-singapore.html", "jammu & kashmir": "where-to-stay-kashmir.html", "kerala": "where-to-stay-kerala.html", "goa": "where-to-stay-goa.html", "maharashtra": "where-to-stay-maharashtra.html", "thailand": "where-to-stay-thailand.html", "ladakh": "where-to-stay-ladakh.html", "gujarat": "where-to-stay-gujarat.html", "france": "where-to-stay-europe.html", "switzerland": "where-to-stay-europe.html", "germany": "where-to-stay-europe.html", "austria": "where-to-stay-europe.html", "italy": "where-to-stay-europe.html" };
     function loadRegions(zoneName) {
+        { const gi = document.querySelector('.guide-index'); if (gi) gi.style.display = 'none'; }
         currentZone = zoneName;
         tileGrid.style.display = "grid";
         hotelGrid.style.display = "none";
@@ -3140,6 +3142,7 @@
     }
 
     function loadHotels(regionName) {
+        { const gi = document.querySelector('.guide-index'); if (gi) gi.style.display = 'none'; }
         currentRegion = regionName;
         selectedCity = "all";
         tileGrid.style.display = "none";

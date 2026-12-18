@@ -29,6 +29,8 @@ faqs = [
      "Yes. It is wheelchair friendly with lifts, and free air-conditioned shuttle buses run between the attractions."),
     ("How do you reach the Statue of Unity from Pune?",
      "Go to Mumbai, then take train 12927, the Dadar–Ekta Nagar Superfast Express, from Dadar (11:50 pm) to Ekta Nagar (7:30 am). Check current timings on IRCTC."),
+    ("What can you do if you reach Ekta Nagar before hotel check-in?",
+     "Leave your luggage in the Hotel BRG lobby, freshen up in the common washroom and start sightseeing; you get your room in the afternoon. Or book the room from the previous night so you can check in as soon as you arrive. Standard check-in is around 1 pm; confirm with the hotel."),
     ("Are the buses between attractions free?",
      "Yes, the air-conditioned shuttle buses are free. Carry a valid ticket for the attraction you're going to, in case they check."),
     ("Which attractions do kids enjoy most?",
@@ -101,7 +103,7 @@ body = f'''
 <table>
 <thead><tr><th>When</th><th>Plan</th></tr></thead>
 <tbody>
-<tr><td><strong>8 to 9 am</strong></td><td>Reach Ekta Nagar. We had a light breakfast at a cafe near the station, then went to Hotel BRG.</td></tr>
+<tr><td><strong>8 to 9 am</strong></td><td>Reach Ekta Nagar. We had a light breakfast at a cafe near the station, then went to Hotel BRG to leave our bags and freshen up (<a href="#early-arrival">arriving before check-in</a>).</td></tr>
 <tr><td><strong>10 am to 12 noon</strong></td><td>Statue of Unity, the world's tallest statue. It's wheelchair friendly with lifts, so it's easy with grandparents.</td></tr>
 <tr><td><strong>Late morning</strong></td><td>Children Nutrition Park: a toy train takes you through 7 or 8 stops, each an AC room that explains food and nutrition through fun activities.</td></tr>
 <tr><td><strong>Lunch</strong></td><td>The food court (we ate at the Children Nutrition Park cafe).</td></tr>
@@ -132,6 +134,14 @@ body = f'''
 <h2 id="from-pune">How do you reach Ekta Nagar from Pune?</h2>
 <p>We went from Pune to Mumbai, then took the direct overnight train <strong>12927, the Dadar–Ekta Nagar Superfast Express</strong>. It leaves Dadar at 11:50 pm and reaches Ekta Nagar at 7:30 am. For the way back, <strong>12928</strong> leaves Ekta Nagar at 9:25 pm and reaches Dadar at 5:30 am. Check current timings on IRCTC before you book.</p>
 
+<h2 id="early-arrival">What if you arrive before check-in?</h2>
+<p>The train reaches Ekta Nagar at 7:30 am, well before check-in. You have two options:</p>
+<ul>
+<li><strong>Go straight to the hotel:</strong> leave your luggage in the Hotel BRG lobby, freshen up in the common washroom there, and head out to the Statue of Unity. You get your room when you're back in the afternoon.</li>
+<li><strong>Book the room from the previous night:</strong> you can check in as soon as you arrive, freshen up in your own room and then go sightseeing, without waiting in the lobby.</li>
+</ul>
+<p>Standard check-in is around 1 pm; confirm the time with the hotel directly.</p>
+
 <h2 id="getting-around">How do you get around Ekta Nagar?</h2>
 <p>Hotel BRG's reception called an auto to take us to the statue. Inside the main area, free air-conditioned shuttle buses run between the attractions. Carry a valid ticket for the attraction you're heading to, in case they check.</p>
 
@@ -161,6 +171,7 @@ body = f'''
 <li><strong>Reach by 8 or 9 am</strong> and book a 10 am to 12 noon statue slot online, early.</li>
 <li><strong>Book the free laser show</strong> when you buy tickets, and early: we missed the campus slot and watched from the Helipad.</li>
 <li><strong>Use the free AC shuttle buses</strong> between attractions, and keep your tickets handy.</li>
+<li><strong>Arriving early?</strong> Leave your bags in the Hotel BRG lobby and freshen up in the common washroom, or book the room from the previous night to check in straight away.</li>
 <li><strong>Leave your bags at Hotel BRG</strong> on checkout day and sightsee before your train.</li>
 <li>Which ticket to buy, and our ₹150 tip: <a href="statue-of-unity-tickets-blueprint.html">Statue of Unity tickets guide</a>.</li>
 </ul>

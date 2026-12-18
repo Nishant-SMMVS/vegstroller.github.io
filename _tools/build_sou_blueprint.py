@@ -156,7 +156,7 @@ body = f'''
 <li>The laser and projection show at the statue in the evening</li>
 <li>Optional: the river cruise and the Narmada Ghat aarti</li>
 </ul>
-<p>For our hour-by-hour plan, watch our <a href="https://www.instagram.com/reel/DdMKbO5vAPJ/" {N}>48 hours in Ekta Nagar Reel</a> and the <a href="https://youtu.be/DMy4bSIaSHc" {N}>1-day and 2-day itinerary video</a>.</p>
+<p>For our hour-by-hour plan, watch our <a href="https://www.instagram.com/reel/DdMKbO5vAPJ/" {N}>48 hours in Ekta Nagar Reel</a> and the <a href="https://youtu.be/DMy4bSIaSHc" {N}>1-day and 2-day itinerary video</a>. Or read our full <a href="statue-of-unity-itinerary-blueprint.html">Statue of Unity 2-day itinerary with kids</a>.</p>
 
 <h2 id="where-to-stay">Where should a family stay near the Statue of Unity?</h2>
 <ul>

@@ -20,9 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Where our family eats: 100% pure vegetarian restaurants in Pune, Mumbai, Leh and across India, with Jain, vegan and gluten-free options marked. No meat, no fish, no egg.">
+<meta name="description" content="Where our family eats: 100% pure vegetarian restaurants in Pune, Mumbai, Leh, Meghalaya and across India, with Jain, vegan and gluten-free options marked. No meat, no fish, no egg.">
 <link rel="canonical" href="https://vegstroller.com/veg-dining.html">
-<title>Pure Veg Restaurants in Pune, Mumbai & Leh, with Jain & Vegan Options | VegStroller</title>
+<title>Pure Veg Restaurants in Pune, Mumbai, Leh & Meghalaya, with Jain & Vegan Options | VegStroller</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lato:wght@300;400;700&display=swap">
@@ -217,6 +217,15 @@
 <li><strong>Neha Snacks</strong> (Indian · À la carte · Leh Market). Simple food, good for a quick meal. <em>We've eaten here · our rating 3.5/5</em></li>
 <li><strong>Tsas by Dolkhar</strong> (Ladakhi and multi-cuisine · À la carte · Lower Tukcha Road). A good place to try authentic Ladakhi dishes. Options for: Jain, vegan, gluten-free. <em>On our list</em></li>
 </ul>
+<h3>Cherrapunji, Meghalaya</h3>
+<ul>
+<li><strong>Green Leaf</strong> (North Indian, South Indian, Chinese · À la carte · Near Sohra police station). Cosy interiors and a wide menu; hot soups are perfect in the cold. <em>We've eaten here · our rating 4/5</em></li>
+<li><strong>Orange Roots</strong> (Indian, thalis and dosas · Thali and à la carte · Sohra–Shella Road). Thali combos and dosas, run mostly by women staff; we liked all four dishes we ordered. <em>We've eaten here · our rating 4/5</em></li>
+</ul>
+<h3>Shillong, Meghalaya</h3>
+<ul>
+<li><strong>Delhi Mishtan Bhandar</strong> (Sweets, chaat and snacks · Counter service · Police Bazaar). Average chaat, but the jalebi is a must; packed in the evenings. <em>We've eaten here · our rating 3/5</em></li>
+</ul>
 <h3>Chains across India</h3>
 <ul>
 <li><strong>Rajdhani</strong> (Rajasthani · Thali · Multiple outlets). An evergreen family favourite. <em>We've eaten here · our rating 4.5/5</em></li>
@@ -250,6 +259,12 @@
 //           false = on our list (no rating shown until we visit)
 // ============================================================
 const restaurants = [
+  { name: "Orange Roots", category: "Casual dining", cuisine: "Indian, thalis and dosas", group: "Indian", zone: "Northeast India", region: "Meghalaya", city: "Cherrapunji", area: "Sohra–Shella Road", format: "Thali and à la carte",
+    note: "Thali combos and dosas, run mostly by women staff; we liked all four dishes we ordered", rating: 4, visited: true },
+  { name: "Green Leaf", category: "Casual dining", cuisine: "North Indian, South Indian, Chinese", group: "Indian", zone: "Northeast India", region: "Meghalaya", city: "Cherrapunji", area: "Near Sohra police station", format: "À la carte",
+    note: "Cosy interiors and a wide menu; hot soups are perfect in the cold", rating: 4, visited: true },
+  { name: "Delhi Mishtan Bhandar", category: "Casual dining", cuisine: "Sweets, chaat and snacks", group: "Indian", zone: "Northeast India", region: "Meghalaya", city: "Shillong", area: "Police Bazaar", format: "Counter service",
+    note: "Average chaat, but the jalebi is a must; packed in the evenings", rating: 3, visited: true },
   { name: "Avatara", category: "Experience dining", cuisine: "Indian", group: "Indian", zone: "West India", region: "Maharashtra", city: "Mumbai", area: "Santacruz West", format: "Tasting menu",
     note: "Award-winning restaurant with an experiential tasting menu", rating: 4.75, vegan: true, jain: true, gf: true, visited: false },
   { name: "Burma Burma", category: "Fine dining", cuisine: "Burmese", group: "Asian", zone: "Across India", region: "Across India", city: "Multiple cities", area: "Multiple outlets", format: "Curated menu",
@@ -299,11 +314,13 @@ const restaurants = [
 const zones = [
   { name: "West India", image: "images/stays/west-india-mahabaleshwar.jpg" },
   { name: "North India", image: "https://images.unsplash.com/photo-1600438831035-48f5f196d3bf?q=80&w=800&auto=format" },
+  { name: "Northeast India", image: "images/blueprints/meghalaya-orange-roots.jpg" },
   { name: "Across India", subtitle: "Chains we trust in many cities" }
 ];
 const regions = [
   { zone: "West India", name: "Maharashtra", image: "images/stays/maharashtra-mahabaleshwar.jpg" },
-  { zone: "North India", name: "Ladakh", image: "https://images.unsplash.com/photo-1619837374214-f5b9eb80876d?q=80&w=800&auto=format" }
+  { zone: "North India", name: "Ladakh", image: "https://images.unsplash.com/photo-1619837374214-f5b9eb80876d?q=80&w=800&auto=format" },
+  { zone: "Northeast India", name: "Meghalaya", image: "images/blueprints/meghalaya-green-leaf.jpg" }
 ];
 
 const DIETS = [["jain", "Jain"], ["vegan", "Vegan"], ["gf", "Gluten-free"]];

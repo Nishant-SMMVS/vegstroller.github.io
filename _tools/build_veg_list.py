@@ -9,7 +9,8 @@ a = s.index('const restaurants = ['); b = s.index('];', a) + 2
 js = s[a:b] + '\nprocess.stdout.write(JSON.stringify(restaurants));'
 rs = json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
 groups = [("Pune", lambda r: r['city'] == 'Pune'), ("Mumbai", lambda r: r['city'] == 'Mumbai'),
-          ("Leh, Ladakh", lambda r: r['city'] == 'Leh'), ("Chains across India", lambda r: r['region'] == 'Across India')]
+          ("Leh, Ladakh", lambda r: r['city'] == 'Leh'),
+          ("Cherrapunji, Meghalaya", lambda r: r['city'] == 'Cherrapunji'), ("Shillong, Meghalaya", lambda r: r['city'] == 'Shillong'), ("Chains across India", lambda r: r['region'] == 'Across India')]
 def item(r):
     diets = ', '.join(l for k, l in (('jain', 'Jain'), ('vegan', 'vegan'), ('gf', 'gluten-free')) if r.get(k))
     who = f"We've eaten here · our rating {r['rating']:g}/5" if r.get('visited') else "On our list"

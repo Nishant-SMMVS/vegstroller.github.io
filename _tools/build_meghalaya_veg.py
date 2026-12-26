@@ -115,6 +115,10 @@ body = f'''
 <p><strong>Egg and Jain food:</strong> neither Orange Roots nor Green Leaf serves egg. We believe both can make Jain food on request, but we didn't try it, so ask when you order.</p>
 
 <h2 id="shillong">Shillong</h2>
+<figure style="margin:24px auto;max-width:380px;text-align:center;">
+<img src="images/blueprints/meghalaya-shillong-christmas-lights.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Christmas angel lights over Police Bazaar, Shillong">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">Police Bazaar during Christmas week.</figcaption>
+</figure>
 
 <h3 id="delhi-mishtan-bhandar">Delhi Mishtan Bhandar, Police Bazaar</h3>
 <figure style="margin:24px auto;max-width:600px;text-align:center;">

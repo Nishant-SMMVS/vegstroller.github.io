@@ -29,7 +29,7 @@ faqs = [
     ("Is there a pure veg restaurant between Guwahati and Shillong?",
      "Yes. Jiva Veg is on the Guwahati to Shillong road and is highly recommended. Sardarji Pure Veg Dhaba is another option on the same road."),
     ("Is there a pure veg restaurant between Shillong and Cherrapunji?",
-     "Extra Butter and Cloud Country are pure-veg places on the road from Shillong to Sohra. We saw them on the way but didn't eat there."),
+     "Cloud Country is a pure-veg place on the road from Shillong to Sohra, and Extra Butter is a pure-veg restaurant on the Shillong side of the drive. We saw them on the way but didn't eat there."),
 ]
 
 article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC,
@@ -80,7 +80,8 @@ body = f'''
 <tr><td><strong>Jiva Veg</strong></td><td>Guwahati–Shillong road</td><td>Pure veg restaurant</td><td>Highly recommended</td></tr>
 <tr><td><strong>Sardarji Pure Veg Dhaba</strong></td><td>Guwahati–Shillong road</td><td>Dhaba</td><td>Seen from the road</td></tr>
 <tr><td><strong>Shreem Snacks</strong></td><td>Police Bazaar, Shillong</td><td>Thalis, North Indian, Chinese, snacks</td><td>Spotted</td></tr>
-<tr><td><strong>Extra Butter</strong>, <strong>Cloud Country</strong></td><td>Shillong–Sohra road</td><td>Pure veg</td><td>Seen on the way</td></tr>
+<tr><td><strong>Extra Butter</strong></td><td>Near Shillong</td><td>Pure veg</td><td>Seen on the way</td></tr>
+<tr><td><strong>Cloud Country</strong></td><td>Shillong–Sohra road</td><td>Pure veg</td><td>Seen on the way</td></tr>
 </tbody>
 </table>
 </div>
@@ -148,7 +149,7 @@ body = f'''
 </ul>
 
 <h3 id="sohra-shillong">Shillong to Sohra</h3>
-<p><strong>Extra Butter</strong> is a pure-veg restaurant on the way to Sohra, and <strong>Cloud Country</strong> is another on the same road. We saw them while driving but didn't eat there, so treat them as leads.</p>
+<p><strong>Cloud Country</strong> is a pure-veg restaurant on the road between Shillong and Sohra, and <strong>Extra Butter</strong> is another near Shillong, about 40 km before Sohra. We saw them while driving but didn't eat there, so treat them as leads.</p>
 
 <h2 id="tips">Our family's tips for veg food in Meghalaya</h2>
 <ul>

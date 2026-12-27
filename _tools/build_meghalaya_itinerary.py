@@ -27,7 +27,7 @@ faqs = [
     ("Is Rainbow Falls worth it?",
      "We don't recommend it for families. The extra trek beyond the Double Decker bridge is very steep, and very few people go."),
     ("Which places in Meghalaya are easy for senior citizens?",
-     "Umiam Lake is the easiest: no climbing or steps. The steep treks to the root bridges and waterfall pools are best left out for anyone with knee trouble."),
+     "Umiam Lake is the easiest: no climbing or steps. Lyngksiar Falls is also easy, with a simple walk and only about 100 to 200 steps down. The steep treks to the root bridges and waterfall pools are best left out for anyone with knee trouble."),
     ("Is Mawphlang Sacred Forest worth visiting with kids?",
      "It depends on your kids. The guided half trek takes about an hour, and a ₹350 guide fee is included in the ticket. We found it okay, but our children got bored."),
     ("Is Elephant Falls in Shillong worth visiting?",
@@ -81,7 +81,7 @@ body = f'''
 <tr><td><strong>Double Decker Living Root Bridge</strong> + natural pool</td><td>Fit families who can climb</td><td>Must do, but tough</td></tr>
 <tr><td><strong>Single Decker Root Bridge</strong></td><td>Fit families</td><td>Skippable</td></tr>
 <tr><td><strong>Rainbow Falls</strong></td><td>Very fit adults only</td><td>Skip</td></tr>
-<tr><td><strong>Lyngksiar Falls</strong></td><td>Families who like a swim</td><td>Worth it</td></tr>
+<tr><td><strong>Lyngksiar Falls</strong></td><td>Everyone, including seniors</td><td>Must do</td></tr>
 <tr><td><strong>Arwah Cave</strong></td><td>Kids especially</td><td>Worth it</td></tr>
 <tr><td><strong>Garden of Caves</strong></td><td>Families</td><td>Worth it, on the Shillong–Sohra drive</td></tr>
 <tr><td><strong>Mawphlang Sacred Forest</strong></td><td>Adults keen on nature and culture</td><td>Okay; our kids got bored</td></tr>
@@ -144,7 +144,7 @@ body = f'''
 <h2 id="day-3">Day 3: caves and a waterfall swim around Sohra</h2>
 <ul>
 <li><strong>Garden of Caves:</strong> good. It's on the road between Shillong and Sohra, so cover it on your drive in or out and save time on your sightseeing day.</li>
-<li><strong>Lyngksiar Falls:</strong> we took a dip. The water was ice cold, but it was great fun.</li>
+<li><strong>Lyngksiar Falls:</strong> one of the easiest waterfalls around Sohra, and good even for senior parents. The walk is simple and mostly flat, with only about 100 to 200 steps down. At the bottom you can dip your feet, or rent a life jacket and swim. We took a dip: the water was ice cold, but it was great fun.</li>
 </ul>
 <figure style="margin:24px auto;max-width:460px;text-align:center;">
 <img src="images/blueprints/meghalaya-lyngksiar-falls.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Swimming in the pool at Lyngksiar Falls near Sohra, Meghalaya">
@@ -153,6 +153,11 @@ body = f'''
 <ul>
 <li><strong>Arwah Cave:</strong> good, and the kids loved it. At a few spots you have to crawl or walk bent over.</li>
 </ul>
+<figure style="margin:24px auto;max-width:380px;text-align:center;">
+<img src="images/blueprints/meghalaya-arwah-cave-trail.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Forest trail leading to Arwah Cave near Sohra, Meghalaya">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">The forest trail to Arwah Cave.</figcaption>
+</figure>
+
 <figure style="margin:24px auto;max-width:420px;text-align:center;">
 <img src="images/blueprints/meghalaya-garden-of-caves.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Garden of Caves waterfall and walkway near Sohra, Meghalaya">
 <figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">Garden of Caves: easy to fit in on the Shillong–Sohra drive.</figcaption>
@@ -161,9 +166,9 @@ body = f'''
 
 <h2 id="day-4">Day 4: Sohra to Shillong, via Mawphlang Sacred Forest</h2>
 <p><strong>Mawphlang Sacred Forest</strong> was okay for us. The ticket includes a <strong>mandatory guide fee of ₹350</strong>. Only the <strong>half trek</strong> is allowed now (the full trek closed a long time ago), and it takes about <strong>an hour</strong>. The forest is lovely, and our guide explained the different trees and some of the rituals performed there. The adults found it interesting enough, but <strong>the kids got bored</strong>. With young children, you could skip it.</p>
-<figure style="margin:24px auto;max-width:380px;text-align:center;">
-<img src="images/blueprints/meghalaya-mawphlang-forest.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Trail through Mawphlang Sacred Forest, Meghalaya">
-<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">The guided half trek through Mawphlang Sacred Forest.</figcaption>
+<figure style="margin:24px auto;max-width:420px;text-align:center;">
+<img src="images/blueprints/meghalaya-mawphlang-monoliths.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Stone seat among the monoliths in Mawphlang Sacred Forest, Meghalaya">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">Stone seats among the monoliths at Mawphlang Sacred Forest.</figcaption>
 </figure>
 <p>We reached Shillong in the evening, checked in, and went out for chaat and jalebi in Police Bazaar.</p>
 
@@ -172,7 +177,7 @@ body = f'''
 
 <h2 id="tips">Our family's tips</h2>
 <ul>
-<li><strong>Match the plan to your family.</strong> With grandparents, keep the steep treks out and spend more time at easy spots like Umiam Lake.</li>
+<li><strong>Match the plan to your family.</strong> With grandparents, keep the steep treks out and spend more time at easy spots like Umiam Lake and Lyngksiar Falls.</li>
 <li><strong>Do Garden of Caves on the transfer</strong> between Shillong and Sohra.</li>
 <li><strong>Carry swimwear every day,</strong> and swim around noon when the water feels warmest.</li>
 <li><strong>Leave by 7:30 am;</strong> daylight runs out by 4:30 pm in December.</li>

@@ -27,11 +27,11 @@ faqs = [
     ("Is Rainbow Falls worth it?",
      "We don't recommend it for families. The extra trek beyond the Double Decker bridge is very steep, and very few people go."),
     ("Which places in Meghalaya are easy for senior citizens?",
-     "Umiam Lake is the easiest: no climbing or steps. Lyngksiar Falls is also easy, with a simple walk and only about 100 to 200 steps down. The steep treks to the root bridges and waterfall pools are best left out for anyone with knee trouble."),
+     "Umiam Lake is the easiest: no climbing or steps. Lyngksiar Falls is also easy, with a simple walk and only about 100 to 200 steps down. Mawphlang Sacred Forest is a gentle walk too. The steep treks to the root bridges and waterfall pools are best left out for anyone with knee trouble."),
     ("How long is the Wahkhen bamboo trek to U Mawryngkhang?",
      "About 5 km in total, roughly 1.5 hours each way. It took our family from 12:45 pm to 4 pm, including rest at the two viewpoints. It's mostly bamboo walkways with some stone stairs, so it suits kids and seniors who can manage steps."),
     ("Is Mawphlang Sacred Forest worth visiting with kids?",
-     "It depends on your kids. The guided half trek takes about an hour, and a ₹350 guide fee is included in the ticket. We found it okay, but our children got bored."),
+     "Yes. The guided half trek takes about an hour and the walk is very gentle, so it suits kids and senior parents. A ₹350 guide fee is included in the ticket. Our kids got a little bored with the explanations, so keep it short for younger ones."),
     ("Is Elephant Falls in Shillong worth visiting?",
      "It's pleasant, but if you've already seen the waterfalls around Cherrapunji, it feels quite ordinary."),
 ]
@@ -87,7 +87,7 @@ body = f'''
 <tr><td><strong>Arwah Cave</strong></td><td>Yes, they love it</td><td>Depends: some crawling</td><td>Worth it</td></tr>
 <tr><td><strong>Garden of Caves</strong></td><td>Yes</td><td>Depends: some steps</td><td>Worth it, on the Shillong–Sohra drive</td></tr>
 <tr><td><strong>Wahkhen bamboo trek</strong> (U Mawryngkhang)</td><td>Yes</td><td>Depends: if they can manage stairs</td><td>Must do</td></tr>
-<tr><td><strong>Mawphlang Sacred Forest</strong></td><td>Older kids (ours got bored)</td><td>Depends: an hour's walk</td><td>Okay</td></tr>
+<tr><td><strong>Mawphlang Sacred Forest</strong></td><td>Yes</td><td>Yes (gentle walk)</td><td>Worth it</td></tr>
 <tr><td><strong>Aircraft Museum</strong>, Shillong</td><td>Yes</td><td>Yes</td><td>Worth it, with Elephant Falls</td></tr>
 <tr><td><strong>Elephant Falls</strong>, Shillong</td><td>Yes</td><td>Depends: steps to the lower falls</td><td>Ordinary after Sohra</td></tr>
 <tr><td>Mawsmai Cave, Eco Park, Nohkalikai Falls</td><td>&ndash;</td><td>&ndash;</td><td>We skipped these</td></tr>
@@ -172,7 +172,15 @@ body = f'''
 <p><strong>What we skipped:</strong> <strong>Mawsmai Cave</strong> (we heard it involves much more crawling), <strong>Eco Park</strong> (it didn't look worth it from the videos) and <strong>Nohkalikai Falls</strong> (we ran out of daylight after two waterfalls and a swim).</p>
 
 <h2 id="day-4">Day 4: Sohra to Shillong, via Mawphlang Sacred Forest</h2>
-<p><strong>Mawphlang Sacred Forest</strong> was okay for us. The ticket includes a <strong>mandatory guide fee of ₹350</strong>. Only the <strong>half trek</strong> is allowed now (the full trek closed a long time ago), and it takes about <strong>an hour</strong>. The forest is lovely, and our guide explained the different trees and some of the rituals performed there. The adults found it interesting enough, but <strong>the kids got bored</strong>. With young children, you could skip it.</p>
+<p><strong>Mawphlang Sacred Forest</strong> was okay for us. The ticket includes a <strong>mandatory guide fee of ₹350</strong>. Only the <strong>half trek</strong> is allowed now (the full trek closed a long time ago), and it takes about <strong>an hour</strong>. The forest is lovely, and our guide explained the different trees and some of the rituals performed there. The walk is very gentle with nothing difficult, so I'd recommend it for both kids and senior parents. Ours did get a little bored with the explanations, so keep it short and fun for younger kids.</p>
+<figure style="margin:24px auto;max-width:460px;text-align:center;">
+<img src="images/blueprints/meghalaya-mawphlang-sign.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Our family at the Mawphlang Sacred Forest sign, Meghalaya">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">At the entrance to Mawphlang Sacred Forest.</figcaption>
+</figure>
+<figure style="margin:24px auto;max-width:380px;text-align:center;">
+<img src="images/blueprints/meghalaya-mawphlang-forest.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Inside Mawphlang Sacred Forest, Meghalaya">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">Inside the sacred forest: an easy, shaded walk.</figcaption>
+</figure>
 
 <p>We reached Shillong in the evening, checked in, and went out for chaat and jalebi in Police Bazaar.</p>
 

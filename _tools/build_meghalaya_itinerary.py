@@ -28,7 +28,7 @@ faqs = [
      "We don't recommend it for families. The extra trek beyond the Double Decker bridge is very steep, and very few people go."),
     ("Which places in Meghalaya are easy for senior citizens?",
      "Umiam Lake is the easiest: no climbing or steps. Lyngksiar Falls is also easy, with a simple walk and only about 100 to 200 steps down. The steep treks to the root bridges and waterfall pools are best left out for anyone with knee trouble."),
-    ("How long is the Wahkhen bamboo trek?",
+    ("How long is the Wahkhen bamboo trek to U Mawryngkhang?",
      "About 5 km in total, roughly 1.5 hours each way. It took our family from 12:45 pm to 4 pm, including rest at the two viewpoints. It's mostly bamboo walkways with some stone stairs, so it suits kids and seniors who can manage steps."),
     ("Is Mawphlang Sacred Forest worth visiting with kids?",
      "It depends on your kids. The guided half trek takes about an hour, and a ₹350 guide fee is included in the ticket. We found it okay, but our children got bored."),
@@ -86,7 +86,7 @@ body = f'''
 <tr><td><strong>Lyngksiar Falls</strong></td><td>Everyone, including seniors</td><td>Must do</td></tr>
 <tr><td><strong>Arwah Cave</strong></td><td>Kids especially</td><td>Worth it</td></tr>
 <tr><td><strong>Garden of Caves</strong></td><td>Families</td><td>Worth it, on the Shillong–Sohra drive</td></tr>
-<tr><td><strong>Wahkhen bamboo trek</strong></td><td>Active families, incl. seniors who can manage stairs</td><td>Must do</td></tr>
+<tr><td><strong>Wahkhen bamboo trek</strong> (U Mawryngkhang)</td><td>Active families, incl. seniors who can manage stairs</td><td>Must do</td></tr>
 <tr><td><strong>Mawphlang Sacred Forest</strong></td><td>Adults keen on nature and culture</td><td>Okay; our kids got bored</td></tr>
 <tr><td><strong>Elephant Falls</strong>, Shillong</td><td>Everyone</td><td>Ordinary after Sohra</td></tr>
 <tr><td>Mawsmai Cave, Eco Park, Nohkalikai Falls</td><td>&ndash;</td><td>We skipped these</td></tr>
@@ -175,7 +175,7 @@ body = f'''
 </figure>
 <p>We reached Shillong in the evening, checked in, and went out for chaat and jalebi in Police Bazaar.</p>
 
-<h2 id="day-5">Day 5: the Wahkhen bamboo trek</h2>
+<h2 id="day-5">Day 5: the Wahkhen bamboo trek to U Mawryngkhang</h2>
 <p>This was one of the most fun days of the trip, and I'd recommend it for kids, adults and senior citizens alike, as long as everyone can manage stairs and is reasonably active.</p>
 <figure style="margin:24px auto;max-width:600px;text-align:center;">
 <img src="images/blueprints/meghalaya-wahkhen-bamboo-trail.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Bamboo bridge walkway on the Wahkhen bamboo trek, Meghalaya">
@@ -184,7 +184,7 @@ body = f'''
 <ul>
 <li><strong>Distance and time:</strong> about 5 km and roughly 8,000 steps in total, around 1.5 hours each way.</li>
 <li><strong>The path:</strong> mostly bamboo bridges and walkways along the hillside, with some natural stone stairs going up and some going down. The walk itself is simple.</li>
-<li><strong>Two viewpoints:</strong> the first is easy to reach; the second is also easy but has some steep steps at the end, which the kids found fun.</li>
+<li><strong>Two viewpoints:</strong> the first is easy to reach; the second, at the top of <strong>U Mawryngkhang</strong>, the giant rock locals call the "King of Stones", is also easy but has some steep steps at the end, which the kids found fun.</li>
 <li><strong>Natural pool:</strong> on the way back you can take a dip in the Wahkhen natural swimming pool. The water is clean, and you can even jump in from the rocks. Entry was ₹30 per adult and ₹20 per child.</li>
 </ul>
 <figure style="margin:24px auto;max-width:420px;text-align:center;">
@@ -193,8 +193,12 @@ body = f'''
 </figure>
 <p><strong>Our timing:</strong> we started at 12:45 pm, reached the top at about 2:10 pm, and were back at the parking by 4 pm, including about half an hour of rest in total at the two viewpoints. In December, start earlier so you finish well before sunset at 4:30 pm.</p>
 <figure style="margin:24px auto;max-width:420px;text-align:center;">
-<img src="images/blueprints/meghalaya-wahkhen-viewpoint.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="Valley view from a viewpoint on the Wahkhen bamboo trek">
-<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">The view from the top.</figcaption>
+<img src="images/blueprints/meghalaya-wahkhen-viewpoint.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="U Mawryngkhang, the King of Stones, seen from the suspension bridge on the Wahkhen trek">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">U Mawryngkhang, the "King of Stones", from the suspension bridge.</figcaption>
+</figure>
+<figure style="margin:24px auto;max-width:420px;text-align:center;">
+<img src="images/blueprints/meghalaya-wahkhen-top.jpg" loading="lazy" style="width:100%;height:auto;display:block;" alt="On the bamboo platform at the top of U Mawryngkhang, Wahkhen, Meghalaya">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">At the top: worth every one of those 8,000 steps.</figcaption>
 </figure>
 
 <h2 id="shillong">Shillong</h2>

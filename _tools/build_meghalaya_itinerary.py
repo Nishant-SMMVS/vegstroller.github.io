@@ -72,6 +72,11 @@ body = f'''
 <div class="callout-box">
 <p><strong>Short answer:</strong> for a family, don't miss <strong>Umiam Lake</strong> (easy for everyone, no steps), the roadside <strong>pineapples</strong>, the <strong>Double Decker Living Root Bridge</strong> with a swim in the natural pool (only if everyone can manage about 3,500 steep steps each way), <strong>Lyngksiar Falls</strong> for a dip, <strong>Arwah Cave</strong> for the kids, and the <strong>Wahkhen bamboo trek</strong>. Skip <strong>Rainbow Falls</strong> and the <strong>Single Decker bridge</strong> if energy is limited. This is what our family of four did from 22 December; we'll add the rest of the trip as we go.</p>
 </div>
+<div class="meg-series" style="border:1px solid rgba(168,134,42,0.4);border-radius:10px;padding:14px 18px;margin:22px 0;">
+<p style="margin:0 0 6px;"><strong>Our Meghalaya guides:</strong></p>
+<ul style="margin:0;padding-left:20px;"><li><a href="meghalaya-in-december-blueprint.html" style="color:var(--gold);font-weight:600;">Meghalaya in December: what to expect</a></li><li><a href="meghalaya-pure-veg-restaurants-blueprint.html" style="color:var(--gold);font-weight:600;">Pure veg restaurants in Meghalaya</a></li><li><a href="veg-dining.html" style="color:var(--gold);font-weight:600;">Veg Dining list (Meghalaya section)</a></li></ul>
+</div>
+
 
 <h2 id="at-a-glance">At a glance: what to do and what to skip</h2>
 <div style="overflow-x:auto;">

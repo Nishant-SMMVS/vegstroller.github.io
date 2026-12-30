@@ -83,7 +83,7 @@ body = f'''
 <tr><td><strong>Green Leaf</strong></td><td>Near Sohra police station</td><td>North Indian, South Indian, Chinese</td><td>We ate here</td></tr>
 <tr><td><strong>Delhi Mishtan Bhandar</strong></td><td>Police Bazaar, Shillong</td><td>Sweets, chaat, snacks</td><td>We ate here</td></tr>
 <tr><td><strong>Jiva Veg</strong></td><td>Guwahati–Shillong road</td><td>Pure veg restaurant</td><td>Highly recommended (not tried yet)</td></tr>
-<tr><td><strong>Satviq by Swad East</strong></td><td>Guwahati–Shillong road</td><td>Pure veg and Jain</td><td>On our list</td></tr>
+<tr><td><strong>Satviq by Swad East</strong></td><td>Food court just after the first toll plaza (left side, towards Shillong)</td><td>Pure veg and Jain</td><td>On our list</td></tr>
 <tr><td><strong>Dijon</strong></td><td>Guwahati–Shillong road</td><td>Pure veg</td><td>On our list</td></tr>
 <tr><td><strong>Sardarji Da Dhaba</strong></td><td>Guwahati–Shillong road</td><td>Separate veg section; serves non-veg too</td><td>We ate here: 2.75/5</td></tr>
 <tr><td><strong>Shreem Snacks</strong></td><td>Police Bazaar, Shillong</td><td>Thalis, North Indian, Chinese, snacks</td><td>Spotted</td></tr>
@@ -156,7 +156,7 @@ body = f'''
 <h3 id="guwahati-shillong">Guwahati to Shillong</h3>
 <ul>
 <li><strong>Jiva Veg:</strong> comes highly recommended. We haven't eaten here yet, but saw it on the drive and it's the first place we'd try next time.</li>
-<li><strong>Satviq by Swad East:</strong> pure veg, with Jain food too, so a good stop for Jain families.</li>
+<li><strong>Satviq by Swad East:</strong> pure veg, with Jain food too, so a good stop for Jain families. Easy to find: driving from Guwahati to Shillong, it's on your left just after the first toll plaza, inside a food court.</li>
 <li><strong>Dijon:</strong> another pure-veg restaurant on the highway.</li>
 <li><strong>Sardarji Da Dhaba:</strong> we had lunch here on the way back to Guwahati, and it was very average (2.75/5). It is <strong>not a fully pure-veg place</strong>: the non-veg section is inside, and a separate pure-veg section with its own kitchen is outside. The veg kitchen didn't look very hygienic and the food was just okay. We'd pick one of the places above instead.</li>
 </ul>

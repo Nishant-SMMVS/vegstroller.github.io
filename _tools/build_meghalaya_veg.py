@@ -27,7 +27,7 @@ faqs = [
     ("Where can vegetarians eat in Shillong?",
      "Police Bazaar has several pure-veg options. We tried Delhi Mishtan Bhandar, a sweet, chaat and snack shop; the jalebi was the highlight. Shreem Snacks & Restaurant, just ahead, is another pure-veg option."),
     ("Is there a pure veg restaurant between Guwahati and Shillong?",
-     "Yes. Jiva Veg is on the Guwahati to Shillong road and is highly recommended. Sardarji Pure Veg Dhaba is another option on the same road."),
+     "Yes. Jiva Veg is on the Guwahati to Shillong road and is highly recommended. Satviq by Swad East (with Jain food), Dijon and Sardarji Pure Veg Dhaba are other pure-veg options on the same road."),
     ("Is there a pure veg restaurant between Shillong and Cherrapunji?",
      "Cloud Country is a pure-veg place on the road from Shillong to Sohra, and Extra Butter is a pure-veg restaurant on the Shillong side of the drive. We saw them on the way but didn't eat there."),
 ]
@@ -83,6 +83,8 @@ body = f'''
 <tr><td><strong>Green Leaf</strong></td><td>Near Sohra police station</td><td>North Indian, South Indian, Chinese</td><td>We ate here</td></tr>
 <tr><td><strong>Delhi Mishtan Bhandar</strong></td><td>Police Bazaar, Shillong</td><td>Sweets, chaat, snacks</td><td>We ate here</td></tr>
 <tr><td><strong>Jiva Veg</strong></td><td>Guwahati–Shillong road</td><td>Pure veg restaurant</td><td>Highly recommended</td></tr>
+<tr><td><strong>Satviq by Swad East</strong></td><td>Guwahati–Shillong road</td><td>Pure veg and Jain</td><td>On our list</td></tr>
+<tr><td><strong>Dijon</strong></td><td>Guwahati–Shillong road</td><td>Pure veg</td><td>On our list</td></tr>
 <tr><td><strong>Sardarji Pure Veg Dhaba</strong></td><td>Guwahati–Shillong road</td><td>Dhaba</td><td>Seen from the road</td></tr>
 <tr><td><strong>Shreem Snacks</strong></td><td>Police Bazaar, Shillong</td><td>Thalis, North Indian, Chinese, snacks</td><td>Spotted</td></tr>
 <tr><td><strong>Extra Butter</strong></td><td>Near Shillong</td><td>Pure veg</td><td>Seen on the way</td></tr>
@@ -154,6 +156,8 @@ body = f'''
 <h3 id="guwahati-shillong">Guwahati to Shillong</h3>
 <ul>
 <li><strong>Jiva Veg:</strong> highly recommended, and the stop we'd plan the drive around.</li>
+<li><strong>Satviq by Swad East:</strong> pure veg, with Jain food too, so a good stop for Jain families.</li>
+<li><strong>Dijon:</strong> another pure-veg restaurant on the highway.</li>
 <li><strong>Sardarji Pure Veg Dhaba:</strong> another pure-veg option. From the road it looked basic in interiors and comfort; we didn't go in.</li>
 </ul>
 

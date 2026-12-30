@@ -27,7 +27,7 @@ faqs = [
     ("Where can vegetarians eat in Shillong?",
      "Police Bazaar has several pure-veg options. We tried Delhi Mishtan Bhandar, a sweet, chaat and snack shop; the jalebi was the highlight. Shreem Snacks & Restaurant, just ahead, is another pure-veg option."),
     ("Is there a pure veg restaurant between Guwahati and Shillong?",
-     "Yes. Jiva Veg is on the Guwahati to Shillong road and is highly recommended. Satviq by Swad East (with Jain food), Dijon and Sardarji Pure Veg Dhaba are other pure-veg options on the same road."),
+     "Yes. Jiva Veg on the Guwahati to Shillong road comes highly recommended, though we haven't eaten there ourselves. Satviq by Swad East (with Jain food) and Dijon are other pure-veg options on the same road. Avoid Sardarji Da Dhaba if you want a fully pure-veg place: it also serves non-veg."),
     ("Is there a pure veg restaurant between Shillong and Cherrapunji?",
      "Cloud Country is a pure-veg place on the road from Shillong to Sohra, and Extra Butter is a pure-veg restaurant on the Shillong side of the drive. We saw them on the way but didn't eat there."),
 ]
@@ -66,7 +66,7 @@ body = f'''
     <div class="article-content">
 
 <div class="callout-box">
-<p><strong>Short answer:</strong> yes, a pure-vegetarian family can eat well in Meghalaya. In Cherrapunji (Sohra) we ate at <strong>Orange Roots</strong> and <strong>Green Leaf</strong>; in Shillong, <strong>Police Bazaar</strong> has several veg places; and on the drive up from Guwahati, stop at <strong>Jiva Veg</strong>. One thing to plan for: in December the sun sets around 4:30 pm and most restaurants in Sohra close by <strong>7:30 to 8 pm</strong>, so eat dinner early. We're travelling through Meghalaya as a family this December and will keep adding to this list.</p>
+<p><strong>Short answer:</strong> yes, a pure-vegetarian family can eat well in Meghalaya. In Cherrapunji (Sohra) we ate at <strong>Orange Roots</strong> and <strong>Green Leaf</strong>; in Shillong, <strong>Police Bazaar</strong> has several veg places; and on the drive up from Guwahati, try <strong>Jiva Veg</strong>, <strong>Satviq by Swad East</strong> or <strong>Dijon</strong>. One thing to plan for: in December the sun sets around 4:30 pm and most restaurants in Sohra close by <strong>7:30 to 8 pm</strong>, so eat dinner early. We're travelling through Meghalaya as a family this December and will keep adding to this list.</p>
 </div>
 <div class="meg-series" style="border:1px solid rgba(168,134,42,0.4);border-radius:10px;padding:14px 18px;margin:22px 0;">
 <p style="margin:0 0 6px;"><strong>Our Meghalaya guides:</strong></p>
@@ -82,10 +82,10 @@ body = f'''
 <tr><td><strong>Orange Roots</strong></td><td>Cherrapunji (Sohra)</td><td>Thalis, combos, dosas, snacks</td><td>We ate here</td></tr>
 <tr><td><strong>Green Leaf</strong></td><td>Near Sohra police station</td><td>North Indian, South Indian, Chinese</td><td>We ate here</td></tr>
 <tr><td><strong>Delhi Mishtan Bhandar</strong></td><td>Police Bazaar, Shillong</td><td>Sweets, chaat, snacks</td><td>We ate here</td></tr>
-<tr><td><strong>Jiva Veg</strong></td><td>Guwahati–Shillong road</td><td>Pure veg restaurant</td><td>Highly recommended</td></tr>
+<tr><td><strong>Jiva Veg</strong></td><td>Guwahati–Shillong road</td><td>Pure veg restaurant</td><td>Highly recommended (not tried yet)</td></tr>
 <tr><td><strong>Satviq by Swad East</strong></td><td>Guwahati–Shillong road</td><td>Pure veg and Jain</td><td>On our list</td></tr>
 <tr><td><strong>Dijon</strong></td><td>Guwahati–Shillong road</td><td>Pure veg</td><td>On our list</td></tr>
-<tr><td><strong>Sardarji Pure Veg Dhaba</strong></td><td>Guwahati–Shillong road</td><td>Dhaba</td><td>Seen from the road</td></tr>
+<tr><td><strong>Sardarji Da Dhaba</strong></td><td>Guwahati–Shillong road</td><td>Separate veg section; serves non-veg too</td><td>We ate here: 2.75/5</td></tr>
 <tr><td><strong>Shreem Snacks</strong></td><td>Police Bazaar, Shillong</td><td>Thalis, North Indian, Chinese, snacks</td><td>Spotted</td></tr>
 <tr><td><strong>Extra Butter</strong></td><td>Near Shillong</td><td>Pure veg</td><td>Seen on the way</td></tr>
 <tr><td><strong>Cloud Country</strong></td><td>Shillong–Sohra road</td><td>Pure veg</td><td>Seen on the way</td></tr>
@@ -155,10 +155,10 @@ body = f'''
 
 <h3 id="guwahati-shillong">Guwahati to Shillong</h3>
 <ul>
-<li><strong>Jiva Veg:</strong> highly recommended, and the stop we'd plan the drive around.</li>
+<li><strong>Jiva Veg:</strong> comes highly recommended. We haven't eaten here yet, but saw it on the drive and it's the first place we'd try next time.</li>
 <li><strong>Satviq by Swad East:</strong> pure veg, with Jain food too, so a good stop for Jain families.</li>
 <li><strong>Dijon:</strong> another pure-veg restaurant on the highway.</li>
-<li><strong>Sardarji Pure Veg Dhaba:</strong> another pure-veg option. From the road it looked basic in interiors and comfort; we didn't go in.</li>
+<li><strong>Sardarji Da Dhaba:</strong> we had lunch here on the way back to Guwahati, and it was very average (2.75/5). It is <strong>not a fully pure-veg place</strong>: the non-veg section is inside, and a separate pure-veg section with its own kitchen is outside. The veg kitchen didn't look very hygienic and the food was just okay. We'd pick one of the places above instead.</li>
 </ul>
 
 <h3 id="sohra-shillong">Shillong to Sohra</h3>

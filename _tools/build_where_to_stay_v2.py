@@ -13,7 +13,7 @@ FIRST = ('We stayed', 'We visited', 'My wife stayed', 'Friends stayed')
 
 def btn(h):
     if h.get('website'):
-        return f'<a href="{E(h["website"])}" class="btn-agoda" target="_blank" rel="noopener">Visit official website</a>'
+        return f'<a href="{E(h["website"])}" class="btn-agoda" target="_blank" rel="noopener">{"View on Airbnb" if "airbnb." in h["website"] else "Visit official website"}</a>'
     u = h.get('bookingLink') or ''
     if not u: return ''
     site = 'Agoda' if 'agoda' in u else 'Booking.com'

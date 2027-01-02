@@ -78,21 +78,8 @@ body = f'''
 <div class="callout-box">
 <p><strong>Short answer:</strong> two days is a comfortable pace with kids and grandparents: the statue, parks and laser show on day 1, and the temple, forest and Jungle Safari on day 2. Don\'t plan a Monday, when the statue is closed. This plan is from our family trip in September 2023; ticket prices re-checked January 2027.</p>
 </div>
-
-<h2 id="at-a-glance">At a glance</h2>
-<table>
-<tbody>
-<tr><td><strong>Days</strong></td><td>2 is comfortable with kids and grandparents</td></tr>
-<tr><td><strong>Avoid</strong></td><td>Mondays: the statue is closed</td></tr>
-<tr><td><strong>Tickets</strong></td><td>Book online early; we suggest a 10 am to 12 noon statue slot. ₹150 entry (₹90 for ages 3 to 15) on <a href="https://www.soutickets.in" {N}>soutickets.in</a>; add the free laser show to your cart. <a href="statue-of-unity-tickets-blueprint.html">Which ticket to buy</a></td></tr>
-<tr><td><strong>From Pune</strong></td><td>Pune to Mumbai, then train 12927 from Dadar (11:50 pm) to Ekta Nagar (7:30 am). Back: 12928, 9:25 pm, reaching Dadar at 5:30 am</td></tr>
-<tr><td><strong>Getting around</strong></td><td>Auto from Hotel BRG to the statue, then the free AC shuttle buses between attractions</td></tr>
-<tr><td><strong>Where we stayed</strong></td><td><a href="where-to-stay-gujarat.html#hotel-brg-budget-stay">Hotel BRG Budget Stay</a>, a vegetarian hotel</td></tr>
-<tr><td><strong>Kids' favourites</strong></td><td>Children Nutrition Park, Maze Garden, the statue</td></tr>
-</tbody>
-</table>
-
 <p>&#9654; <strong>Prefer watching?</strong> <a href="#video">Jump to our 1-day and 2-day plan video</a>.</p>
+
 
 <h2 id="two-days">Is 2 days enough for the Statue of Unity?</h2>
 <p>Yes. Two days covers everything worth seeing with children and senior citizens, at an easy pace. Aim to reach Ekta Nagar by 8 or 9 am on day 1, and book your statue slot online as early as you can.</p>
@@ -107,7 +94,7 @@ body = f'''
 <tr><td><strong>Lunch</strong></td><td>The food court (we ate at the Children Nutrition Park cafe).</td></tr>
 <tr><td><strong>Afternoon</strong></td><td>Butterfly Garden and Maze Garden, then cycling at the Riverfront.</td></tr>
 <tr><td><strong>Sunset</strong></td><td>Sardar Sarovar Dam.</td></tr>
-<tr><td><strong>Evening</strong></td><td>The laser and light show at the statue (free; add it to your cart when booking). Then Unity Glow Garden for night photos.</td></tr>
+<tr><td><strong>Evening</strong></td><td>The laser and light show at the statue (free; add it to your cart when booking; <a href="statue-of-unity-laser-show-blueprint.html">campus or Helipad?</a>). Then Unity Glow Garden for night photos.</td></tr>
 </tbody>
 </table>
 

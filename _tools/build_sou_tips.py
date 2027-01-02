@@ -77,7 +77,7 @@ body = f"""
 <h3>3. Buy the basic ticket</h3>
 <p>We recommend the basic ₹150 entry ticket (₹90 for ages 3–15, free under 3) and skipping the viewing gallery: the view is one-sided, through a mesh, and the queues are long. More in our <a href="statue-of-unity-tickets-blueprint.html">Statue of Unity tickets guide</a>.</p>
 <h3>4. Pick your laser show venue to suit your plan</h3>
-<p>The laser show is free, but you have to add it to your cart when you book, so do it early. You can watch from the statue campus or the Helipad. Choose the one that fits your evening plan: we missed the campus slot, watched from the Helipad, and still enjoyed it.</p>
+<p>The laser show is free, but you have to add it to your cart when you book, so do it early. You can watch from the statue campus or the Helipad. Choose the one that fits your evening plan: we missed the campus slot, watched from the Helipad, and still enjoyed it. More in our <a href="statue-of-unity-laser-show-blueprint.html">laser show guide</a>.</p>
 <h3>5. Know the cancellation rules</h3>
 <p>Plans with kids change. Here's the refund policy on soutickets.in:</p>
 <div style="overflow-x:auto;">
@@ -132,7 +132,7 @@ body = f"""
 <h2 id="faq">Frequently asked questions</h2>
 {faq_html}
 
-<p><strong>Plan the rest of your trip:</strong> <a href="statue-of-unity-tickets-blueprint.html">Statue of Unity tickets: which one to buy</a> &middot; <a href="statue-of-unity-itinerary-blueprint.html">Statue of Unity 2-day itinerary with kids</a></p>
+<p><strong>Plan the rest of your trip:</strong> <a href="statue-of-unity-tickets-blueprint.html">Statue of Unity tickets: which one to buy</a> &middot; <a href="statue-of-unity-itinerary-blueprint.html">Statue of Unity 2-day itinerary with kids</a> &middot; <a href="statue-of-unity-laser-show-blueprint.html">Laser show: campus or Helipad</a></p>
 </div>
 <div class="cta-banner">
             <h2 id="more">Explore More</h2>

@@ -89,7 +89,7 @@ body = f'''
 <tr><td><strong>Book on</strong></td><td><a href="https://www.soutickets.in" {N}>soutickets.in</a> (official), or at the counters on site</td></tr>
 <tr><td><strong>Our pick</strong></td><td>₹150 entry ticket; decide on upgrades at the venue</td></tr>
 <tr><td><strong>Open</strong></td><td>8 am to 6 pm, Tuesday to Sunday; closed on Mondays</td></tr>
-<tr><td><strong>Evening show</strong></td><td>Laser show: free with any ticket, but add it to your cart when booking. From 7:30 pm, except Mondays; we watched it from the Helipad</td></tr>
+<tr><td><strong>Evening show</strong></td><td>Laser show: free with any ticket, but add it to your cart when booking. Currently 7:15 to 7:45 pm, with last entry at 7 pm (changes with sunset; check the official website), except Mondays; we watched it from the Helipad</td></tr>
 <tr><td><strong>How long</strong></td><td>2 days is comfortable with kids</td></tr>
 <tr><td><strong>Where we stayed</strong></td><td>Hotel BRG Budget Stay, a vegetarian hotel 15 to 20 minutes away</td></tr>
 </tbody>

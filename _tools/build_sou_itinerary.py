@@ -94,7 +94,7 @@ body = f'''
 <tr><td><strong>Lunch</strong></td><td>The food court (we ate at the Children Nutrition Park cafe).</td></tr>
 <tr><td><strong>Afternoon</strong></td><td>Butterfly Garden and Maze Garden, then cycling at the Riverfront.</td></tr>
 <tr><td><strong>Sunset</strong></td><td>Sardar Sarovar Dam.</td></tr>
-<tr><td><strong>Evening</strong></td><td>The laser and light show at the statue (free; add it to your cart when booking; <a href="statue-of-unity-laser-show-blueprint.html">campus or Helipad?</a>). Then Unity Glow Garden for night photos.</td></tr>
+<tr><td><strong>Evening</strong></td><td>The laser and light show at the statue, currently 7:15 to 7:45 pm, with last entry at 7 pm (free; add it to your cart when booking; <a href="statue-of-unity-laser-show-blueprint.html">campus or Helipad?</a>). Then Unity Glow Garden for night photos.</td></tr>
 </tbody>
 </table>
 

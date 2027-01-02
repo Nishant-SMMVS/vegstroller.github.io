@@ -21,8 +21,8 @@ IMG = 'https://vegstroller.com/images/blueprints/statue-of-unity-from-below.jpg'
 faqs = [
     ("Is the Statue of Unity laser show free?", "Yes, with any Statue of Unity ticket, but you must add it to your cart when you book on soutickets.in. There's no separate show ticket to buy."),
     ("Which is better for the laser show, the SOU campus or the Helipad?", "The campus, near the statue, is said to give the clearer view, but its slots sell out first. We watched from the Helipad and still loved it."),
-    ("What time does the Statue of Unity laser show start?", "Usually between 7:15 and 7:45 pm. The timing has changed several times, so check it on the day."),
-    ("How long is the laser show?", "About 30 to 45 minutes."),
+    ("What time does the Statue of Unity laser show start?", "Currently 7:15 to 7:45 pm, with last entry at 7 pm. Timings change with sunset, so summer and winter times differ; cross-check on the official website before you plan."),
+    ("How long is the laser show?", "About 30 minutes; it currently runs from 7:15 to 7:45 pm."),
     ("Is there a laser show on Monday?", "No. The statue and the show are closed on Mondays."),
     ("Is the laser show good for senior citizens?", "Yes. There are chairs and stone slabs to sit on and no steps at the Helipad, so grandparents can watch comfortably."),
 ]
@@ -86,11 +86,11 @@ body = f"""
 <p>Our pick is the campus, if you can get a slot. We haven't watched from there ourselves, so this is based on what other visitors told us. The Helipad was still a great experience, and the kids and grandparents enjoyed it.</p>
 
 <h2 id="timings">What time does the show start, and how long is it?</h2>
-<p>Ours started at around 7:15 to 7:30 pm and lasted about 30 to 45 minutes. The official timing has changed several times over the years, so check it on soutickets.in or at the venue on the day. There's no show on Mondays, when the statue is closed.</p>
+<p>The show currently runs from <strong>7:15 to 7:45 pm</strong>, with <strong>last entry at 7 pm</strong>. Timings shift with sunset, so summer and winter times differ: cross-check on the official website before you plan your evening. There's no show on Mondays, when the statue is closed.</p>
 
 <h2 id="tips">Our family's tips for the evening</h2>
 <ul>
-<li><strong>Arrive 20 minutes early.</strong> Entry is ticketed, but seats aren't numbered, and the front fills up fast.</li>
+<li><strong>Arrive by 6:45 pm.</strong> Last entry is at 7 pm, seats aren't numbered, and the front fills up fast.</li>
 <li><strong>Seating is easy for grandparents.</strong> There are chairs and stone slabs to sit on, and no steps at the Helipad.</li>
 <li><strong>Carry a jacket in winter</strong> and mosquito repellent for younger children; it can get buggy after dark.</li>
 <li><strong>Buy snacks and water there.</strong> Vendors sell bhel and other light snacks, and water bottles.</li>

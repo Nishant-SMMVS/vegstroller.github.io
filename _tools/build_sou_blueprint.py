@@ -20,7 +20,7 @@ faqs = [
     ("Is the Statue of Unity viewing gallery worth it?",
      "We don't think so. You see the view from one side only, through a mesh, so you can't see properly, and the queue is usually long. That's why we skip it and save the extra money."),
     ("What is the child ticket price at the Statue of Unity?",
-     "Children under 3 go free. Children aged 3 to 15 pay ₹90 for the entry ticket and ₹230 for the viewing gallery. Express Entry costs the same as for an adult (₹1,030). Prices as of December 2026."),
+     "Children under 3 go free. Children aged 3 to 15 pay ₹90 for the entry ticket and ₹230 for the viewing gallery. Express Entry costs the same as for an adult (₹1,030). Prices re-checked January 2027."),
     ("Is Express Entry worth it?",
      "Only on a crowded day. If the viewing-gallery queue is very long and you still want to go up, upgrade to Express Entry (₹1,030) at the venue."),
     ("Is the Statue of Unity laser show free?",
@@ -38,7 +38,7 @@ faqs = [
 article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC,
               "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
               "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
-              "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": URL,
+              "datePublished": "2026-12-15", "dateModified": "2027-01-02", "mainEntityOfPage": URL,
               "image": "https://vegstroller.com/images/blueprints/statue-of-unity-from-below.jpg"}
 crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vegstroller.com/"},
@@ -59,10 +59,10 @@ def ld(o):
 
 E = lambda s: s.replace('&', '&amp;')
 head = (head_top + '\n'
-        f'<title>Statue of Unity Ticket Price 2026: Which Ticket to Buy | VegStroller</title>\n'
+        f'<title>Statue of Unity Ticket Price 2027: Which Ticket to Buy | VegStroller</title>\n'
         f'<meta name="description" content="{E(DESC)}">\n'
         f'<link rel="canonical" href="{URL}">\n'
-        '<meta property="og:title" content="Statue of Unity Ticket Price 2026: Which Ticket to Buy">\n'
+        '<meta property="og:title" content="Statue of Unity Ticket Price 2027: Which Ticket to Buy">\n'
         f'<meta property="og:description" content="{E(DESC)}">\n'
         f'<meta property="og:url" content="{URL}">\n'
         '<meta property="og:type" content="article">\n'
@@ -74,13 +74,13 @@ N = 'target="_blank" rel="noopener"'
 faq_html = '\n'.join(f'<h3>{E(q)}</h3>\n<p>{E(a).replace("soutickets.in", f"<a href=\"https://www.soutickets.in\" {N}>soutickets.in</a>")}</p>' for q, a in faqs)
 
 body = f'''
-    <div class="meta-info">By Nishant Gupta &bull; Updated December 2026 &bull; 5 min read</div>
+    <div class="meta-info">By Nishant Gupta &bull; Updated January 2027 &bull; 5 min read</div>
     <h1 class="article-title">{E(TITLE)}</h1>
     <div class="article-content">
 <p style="font-size:13px;color:#7A7A7A;"><em>Some links are affiliate links; booking through them costs you nothing extra.</em></p>
 
 <div class="callout-box">
-<p><strong>Short answer:</strong> buy the basic <strong>₹150 entry ticket</strong> (₹90 for children aged 3 to 15) on the official site, <a href="https://www.soutickets.in" {N}>soutickets.in</a>. It takes you right up to the feet of the statue. Skip the viewing gallery: the view is through a mesh on one side only, and the queue is long. If you still want to go up, upgrade at the venue, and pick Express Entry only if the line is very long. That's how we did it on our family trip in September 2023, and it saves up to ₹880 per person. Prices and timings below were last checked in December 2026.</p>
+<p><strong>Short answer:</strong> buy the basic <strong>₹150 entry ticket</strong> (₹90 for ages 3 to 15) on the official site, <a href="https://www.soutickets.in" {N}>soutickets.in</a>, and skip the viewing gallery: the view is through a mesh and the queue is long. That's what we did on our family trip in September 2023, and it saves up to ₹880 per person. Prices re-checked January 2027.</p>
 </div>
 
 <h2 id="at-a-glance">At a glance</h2>
@@ -95,13 +95,7 @@ body = f'''
 </tbody>
 </table>
 
-<h2 id="video">Watch: which Statue of Unity ticket to buy</h2>
-{yt.player("rSjqVGFRZEk", "Statue of Unity: Which Ticket to Buy and How to Save ₹880")}
-
-<figure style="margin:30px auto;max-width:420px;text-align:center;">
-<img src="images/blueprints/statue-of-unity-from-below.jpg" width="900" height="1200" loading="lazy" style="width:100%;height:auto;display:block;" alt="The Statue of Unity seen from the base, with the garden beside the steps up to the statue's feet, Ekta Nagar, Gujarat">
-<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">The basic ₹150 ticket gets you this close: right up to the statue's feet.</figcaption>
-</figure>
+<p>&#9654; <strong>Prefer watching?</strong> <a href="#video">Jump to our which-ticket video</a>.</p>
 
 <h2 id="which-ticket">Which Statue of Unity ticket should a family buy?</h2>
 <p>We bought the basic ₹150 ticket, and we recommend it to most families. It covers the statue campus and lets you walk up to the statue's feet.</p>
@@ -113,7 +107,7 @@ body = f'''
 <tr><td>Express Entry</td><td>Viewing gallery with a faster queue</td><td>₹1,030</td><td>₹1,030</td></tr>
 </tbody>
 </table>
-<p>Children under 3 go free. Prices as of December 2026; please check <a href="https://www.soutickets.in" {N}>soutickets.in</a> before you book.</p>
+<p>Children under 3 go free. Prices re-checked January 2027; please check <a href="https://www.soutickets.in" {N}>soutickets.in</a> before you book.</p>
 
 <h3>Why we skipped the viewing gallery</h3>
 <ul>
@@ -157,6 +151,14 @@ body = f'''
 <li>Optional: the river cruise and the Narmada Ghat aarti</li>
 </ul>
 <p>For our hour-by-hour plan, watch our <a href="https://www.instagram.com/reel/DdMKbO5vAPJ/" {N}>48 hours in Ekta Nagar Reel</a> and the <a href="https://youtu.be/DMy4bSIaSHc" {N}>1-day and 2-day itinerary video</a>. Or read our full <a href="statue-of-unity-itinerary-blueprint.html">Statue of Unity 2-day itinerary with kids</a> and our <a href="statue-of-unity-tips-blueprint.html">12 Statue of Unity tips for families</a>.</p>
+
+<h2 id="video">Watch: which Statue of Unity ticket to buy</h2>
+{yt.player("rSjqVGFRZEk", "Statue of Unity: Which Ticket to Buy and How to Save ₹880")}
+
+<figure style="margin:30px auto;max-width:420px;text-align:center;">
+<img src="images/blueprints/statue-of-unity-from-below.jpg" width="900" height="1200" loading="lazy" style="width:100%;height:auto;display:block;" alt="The Statue of Unity seen from the base, with the garden beside the steps up to the statue's feet, Ekta Nagar, Gujarat">
+<figcaption style="font-size:13px;color:#7A7A7A;margin-top:8px;">The basic ₹150 ticket gets you this close: right up to the statue's feet.</figcaption>
+</figure>
 
 <h2 id="where-to-stay">Where should a family stay near the Statue of Unity?</h2>
 <ul>

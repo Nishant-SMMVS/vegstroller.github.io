@@ -35,7 +35,7 @@ faqs = [
 article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC,
               "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
               "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
-              "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": URL}
+              "datePublished": "2026-12-26", "dateModified": "2027-01-02", "mainEntityOfPage": URL}
 crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vegstroller.com/"},
     {"@type": "ListItem", "position": 2, "name": "Blueprints", "item": "https://vegstroller.com/blueprints.html"},
@@ -66,7 +66,7 @@ body = f'''
     <div class="article-content">
 
 <div class="callout-box">
-<p><strong>Short answer:</strong> yes, a pure-vegetarian family can eat well in Meghalaya. In Cherrapunji (Sohra) we ate at <strong>Orange Roots</strong> and <strong>Green Leaf</strong>; in Shillong, <strong>Police Bazaar</strong> has several veg places; and on the drive up from Guwahati, try <strong>Jiva Veg</strong>, <strong>Satviq by Swad East</strong> or <strong>Dijon</strong>. One thing to plan for: in December the sun sets around 4:30 pm and most restaurants in Sohra close by <strong>7:30 to 8 pm</strong>, so eat dinner early. We're travelling through Meghalaya as a family this December and will keep adding to this list.</p>
+<p><strong>Short answer:</strong> yes, a pure-vegetarian family can eat well in Meghalaya: <strong>Orange Roots</strong> and <strong>Green Leaf</strong> in Sohra, <strong>Police Bazaar</strong> in Shillong, and <strong>Satviq by Swad East</strong> on the drive up from Guwahati. Eat dinner early, as Sohra's restaurants close by <strong>7:30 to 8 pm</strong> in December. This is from our family trip, 22 to 31 December 2026.</p>
 </div>
 <div class="meg-series" style="border:1px solid rgba(168,134,42,0.4);border-radius:10px;padding:14px 18px;margin:22px 0;">
 <p style="margin:0 0 6px;"><strong>Our Meghalaya guides:</strong></p>

@@ -37,7 +37,7 @@ faqs = [
 article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC,
               "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
               "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
-              "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": URL}
+              "datePublished": "2026-12-26", "dateModified": "2027-01-02", "mainEntityOfPage": URL}
 crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vegstroller.com/"},
     {"@type": "ListItem", "position": 2, "name": "Blueprints", "item": "https://vegstroller.com/blueprints.html"},
@@ -68,7 +68,7 @@ body = f'''
     <div class="article-content">
 
 <div class="callout-box">
-<p><strong>Short answer:</strong> December is a lovely time for a family trip to Meghalaya, as long as you plan around the <strong>short days</strong>. The sun sets around <strong>4:30 pm</strong> and restaurants in Sohra close by <strong>7:30 to 8 pm</strong>, so start by 7:30 am, eat early and carry cash. The big waterfalls are low (Seven Sisters was completely dry for us) and the hills are browner than on Instagram, but there are plenty of pools for a swim, so pack swimwear. We travelled with our two girls from 22 to 31 December 2026.</p>
+<p><strong>Short answer:</strong> December is a lovely time for a family trip to Meghalaya if you plan around the <strong>short days</strong>: the sun sets around <strong>4:30 pm</strong> and Sohra's restaurants close by <strong>7:30 to 8 pm</strong>, so start early and eat early. Waterfalls are low and the hills are brown, but there are plenty of pools for a swim. This is from our family trip, 22 to 31 December 2026.</p>
 </div>
 <div class="meg-series" style="border:1px solid rgba(168,134,42,0.4);border-radius:10px;padding:14px 18px;margin:22px 0;">
 <p style="margin:0 0 6px;"><strong>Our Meghalaya guides:</strong></p>

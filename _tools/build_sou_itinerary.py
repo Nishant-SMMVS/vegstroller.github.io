@@ -42,7 +42,7 @@ faqs = [
 article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC,
               "author": {"@type": "Person", "name": "Nishant Gupta", "url": "https://vegstroller.com/"},
               "publisher": {"@type": "Organization", "name": "VegStroller", "url": "https://vegstroller.com/"},
-              "datePublished": "2026-12-18", "dateModified": "2026-12-18", "mainEntityOfPage": URL, "image": IMG}
+              "datePublished": "2026-12-18", "dateModified": "2027-01-02", "mainEntityOfPage": URL, "image": IMG}
 crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vegstroller.com/"},
     {"@type": "ListItem", "position": 2, "name": "Blueprints", "item": "https://vegstroller.com/blueprints.html"},
@@ -70,13 +70,13 @@ N = 'target="_blank" rel="noopener"'
 faq_html = '\n'.join(f'<h3>{E(q)}</h3>\n<p>{E(a)}</p>' for q, a in faqs)
 
 body = f'''
-    <div class="meta-info">By Nishant Gupta &bull; Updated December 2026 &bull; 4 min read</div>
+    <div class="meta-info">By Nishant Gupta &bull; Updated January 2027 &bull; 4 min read</div>
     <h1 class="article-title">{E(TITLE)}</h1>
     <div class="article-content">
 <p style="font-size:13px;color:#7A7A7A;"><em>Some links are affiliate links; booking through them costs you nothing extra.</em></p>
 
 <div class="callout-box">
-<p><strong>Short answer:</strong> two days is a comfortable pace for the Statue of Unity with kids and grandparents. Spend <strong>day 1</strong> on the statue, Children Nutrition Park, the gardens, the Riverfront, a sunset at Sardar Sarovar Dam and the evening laser show. Spend <strong>day 2</strong> on Shoolpaneshwar temple, the river, Miyawaki Forest, the Jungle Safari, and in the evening either the Narmada aarti or the Sardar Sarovar Dam light show. Don't plan a Monday, when the statue is closed. We stayed at Hotel BRG Budget Stay, a vegetarian hotel 15 to 20 minutes away, on our family trip in September 2023.</p>
+<p><strong>Short answer:</strong> two days is a comfortable pace with kids and grandparents: the statue, parks and laser show on day 1, and the temple, forest and Jungle Safari on day 2. Don\'t plan a Monday, when the statue is closed. This plan is from our family trip in September 2023; ticket prices re-checked January 2027.</p>
 </div>
 
 <h2 id="at-a-glance">At a glance</h2>
@@ -92,9 +92,7 @@ body = f'''
 </tbody>
 </table>
 
-<h2 id="video">Watch: our 1-day and 2-day plan</h2>
-{yt.player("DMy4bSIaSHc", "SOU Itinerary for 1 Day and 2 Day Trip")}
-<p>Prefer it short? Watch our <a href="https://www.instagram.com/reel/DdMKbO5vAPJ/" {N}>48 hours in Ekta Nagar Reel</a>.</p>
+<p>&#9654; <strong>Prefer watching?</strong> <a href="#video">Jump to our 1-day and 2-day plan video</a>.</p>
 
 <h2 id="two-days">Is 2 days enough for the Statue of Unity?</h2>
 <p>Yes. Two days covers everything worth seeing with children and senior citizens, at an easy pace. Aim to reach Ekta Nagar by 8 or 9 am on day 1, and book your statue slot online as early as you can.</p>
@@ -147,6 +145,10 @@ body = f'''
 
 <h2 id="veg-food">Where can a vegetarian family eat?</h2>
 <p>Hotel BRG is a vegetarian hotel with tasty food and a decent breakfast. On day 1 we had lunch at the Children Nutrition Park cafe, and on day 2 at the hotel.</p>
+
+<h2 id="video">Watch: our 1-day and 2-day plan</h2>
+{yt.player("DMy4bSIaSHc", "SOU Itinerary for 1 Day and 2 Day Trip")}
+<p>Prefer it short? Watch our <a href="https://www.instagram.com/reel/DdMKbO5vAPJ/" {N}>48 hours in Ekta Nagar Reel</a>.</p>
 
 <h2 id="where-to-stay">Where should a family stay for 2 days?</h2>
 <ul>

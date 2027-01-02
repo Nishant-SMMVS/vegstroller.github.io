@@ -174,6 +174,7 @@ body = f'''
 <li><strong>Arriving early?</strong> Leave your bags in the Hotel BRG lobby and freshen up in the common washroom, or book the room from the previous night to check in straight away.</li>
 <li><strong>Leave your bags at Hotel BRG</strong> on checkout day and sightsee before your train.</li>
 <li>Which ticket to buy, and our ₹150 tip: <a href="statue-of-unity-tickets-blueprint.html">Statue of Unity tickets guide</a>.</li>
+<li>Food, luggage, cash, cancellations and the best season: <a href="statue-of-unity-tips-blueprint.html">12 Statue of Unity tips for families</a>.</li>
 </ul>
 
 <h2 id="faq">Frequently asked questions</h2>
